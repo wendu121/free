@@ -5,21 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaobo
-  type: vless
-  server: 136.148.83.70
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaobo
   type: ss
   server: 130.49.189.158
   port: 43558
   cipher: chacha20-ietf-poly1305
   password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
   udp: true
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaobo
+  type: vless
+  server: xinnusvpn.duckdns.org
+  port: 8443
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xinnusvpn.duckdns.org
+  network: ws
+  ws-opts:
+    path: /wsnl
+    headers:
+      Host: xinnusvpn.duckdns.org
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaobo
   type: vless
   server: 136.148.83.70
@@ -30,12 +35,14 @@ proxies:
   skip-cert-verify: true
   servername: aszbk-ru-78dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaobo
-  type: ss
-  server: 194.87.69.12
-  port: 18443
-  cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+  type: vless
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aszbk-ru-78dc.my-fade.cloud
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaobo
   type: vless
   server: 136.148.83.69
@@ -54,6 +61,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: aszbk-ru-78dc.my-fade.cloud
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaobo
+  type: ss
+  server: 194.87.69.12
+  port: 18443
+  cipher: aes-256-gcm
+  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +79,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaobo
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaobo
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaobo
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,5 +91,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaobo
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaobo
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaobo
+  - 🇷🇺 俄罗斯 (Russia) 07 - xiaobo
 rules:
 - MATCH,PROXIES
