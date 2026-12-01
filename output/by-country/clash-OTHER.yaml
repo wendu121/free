@@ -6,33 +6,19 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaobo
   type: vless
-  server: 104.19.33.237
+  server: chatgpt.com
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: tyxyws
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: jp3.yohototo.top
+      Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 02 - xiaobo
-  type: vless
-  server: 172.67.153.64
-  port: 2053
-  uuid: cc05513b-39fb-2d7c-4adb-9235906eedb8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: demsnp.welnax.ir
-  network: ws
-  ws-opts:
-    path: /d0420e4972
-    headers:
-      Host: demsnp.welnax.ir
-- name: 🌐 其他地区 (Other) 03 - xiaobo
   type: vless
   server: 104.18.32.47
   port: 443
@@ -46,76 +32,62 @@ proxies:
     path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
       Host: sinavm2.soft10.ir
+- name: 🌐 其他地区 (Other) 03 - xiaobo
+  type: vless
+  server: 104.17.70.206
+  port: 8443
+  uuid: 1acec266-04ee-4769-b96b-402358531dcb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: highspeed.sahanwickramasinghe.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: highspeed.sahanwickramasinghe.com
 - name: 🌐 其他地区 (Other) 04 - xiaobo
   type: vless
-  server: 172.64.155.209
+  server: 172.64.190.13
   port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /tyxyws
     headers:
-      Host: sinavm2.soft10.ir
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 05 - xiaobo
   type: vless
-  server: 172.64.155.209
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  server: 172.66.40.229
+  port: 8443
+  uuid: 1acec266-04ee-4769-b96b-402358531dcb
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: highspeed.sahanwickramasinghe.com
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /
     headers:
-      Host: sinavm2.soft10.ir
+      Host: highspeed.sahanwickramasinghe.com
 - name: 🌐 其他地区 (Other) 06 - xiaobo
   type: vless
-  server: 104.21.219.160
+  server: 104.24.225.89
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: GhzO7q51sn2b5e2I1670V7dmx.paGES.DEv
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
     headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 07 - xiaobo
-  type: vless
-  server: 172.64.155.209
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: 🌐 其他地区 (Other) 08 - xiaobo
-  type: vless
-  server: 104.21.219.160
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
+      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -127,8 +99,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - xiaobo
   - 🌐 其他地区 (Other) 05 - xiaobo
   - 🌐 其他地区 (Other) 06 - xiaobo
-  - 🌐 其他地区 (Other) 07 - xiaobo
-  - 🌐 其他地区 (Other) 08 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -140,7 +110,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 04 - xiaobo
   - 🌐 其他地区 (Other) 05 - xiaobo
   - 🌐 其他地区 (Other) 06 - xiaobo
-  - 🌐 其他地区 (Other) 07 - xiaobo
-  - 🌐 其他地区 (Other) 08 - xiaobo
 rules:
 - MATCH,PROXIES
