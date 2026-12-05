@@ -6,18 +6,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇩 ID 01 - xiaobo",
-        "🇮🇩 ID 02 - xiaobo",
-        "🇮🇩 ID 03 - xiaobo"
+        "🇯🇵 日本 (Japan) 01 (家宽) - xiaobo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇩 ID 01 - xiaobo",
-        "🇮🇩 ID 02 - xiaobo",
-        "🇮🇩 ID 03 - xiaobo"
+        "🇯🇵 日本 (Japan) 01 (家宽) - xiaobo"
       ],
       "url": "https://www.google.com/generate_204"
     },
