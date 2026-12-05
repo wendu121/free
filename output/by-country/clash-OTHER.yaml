@@ -6,62 +6,47 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaobo
   type: vless
-  server: 104.21.219.160
+  server: 188.114.97.1
   port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: orc.a56.me
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /cdnws
     headers:
-      Host: jp3.yohototo.top
+      Host: orc.a56.me
 - name: 🌐 其他地区 (Other) 02 - xiaobo
+  type: vless
+  server: 104.18.37.228
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: free.nadun.store
+- name: 🌐 其他地区 (Other) 03 - xiaobo
   type: vmess
-  server: US032021.ssgreen.org
-  port: 443
-  uuid: 918206e7-0429-423a-b36d-6154fb801761
+  server: 172.67.161.144
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: US032021.ssgreen.org
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /wes
+    path: /lMnsZUN4/
     headers:
-      Host: US032021.ssgreen.org
-- name: 🌐 其他地区 (Other) 03 - xiaobo
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐 其他地区 (Other) 04 - xiaobo
-  type: vless
-  server: chatgpt.com
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: sinavm2.soft10.ir
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,7 +55,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - xiaobo
   - 🌐 其他地区 (Other) 02 - xiaobo
   - 🌐 其他地区 (Other) 03 - xiaobo
-  - 🌐 其他地区 (Other) 04 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -79,6 +63,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 01 - xiaobo
   - 🌐 其他地区 (Other) 02 - xiaobo
   - 🌐 其他地区 (Other) 03 - xiaobo
-  - 🌐 其他地区 (Other) 04 - xiaobo
 rules:
 - MATCH,PROXIES
