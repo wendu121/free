@@ -6,82 +6,197 @@ log-level: info
 proxies:
 - name: 🇯🇵 日本 (Japan) 01 - xiaobo
   type: ss
-  server: 8.209.199.75
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  server: 138.2.6.122
+  port: 10001
+  cipher: aes-128-gcm
+  password: Vk1Zid3Cjybl80vYCWPk/g==
   udp: true
 - name: 🇯🇵 日本 (Japan) 02 - xiaobo
-  type: ss
-  server: 8.216.8.84
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
 - name: 🇯🇵 日本 (Japan) 03 - xiaobo
   type: ss
-  server: 8.211.129.80
+  server: 8.216.6.19
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 04 - xiaobo
-  type: ss
-  server: 8.216.9.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
 - name: 🇯🇵 日本 (Japan) 05 - xiaobo
   type: ss
-  server: 47.74.41.139
+  server: 47.74.9.21
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 06 - xiaobo
   type: ss
-  server: 8.209.221.90
+  server: 8.209.249.190
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 07 - xiaobo
-  type: ss
-  server: 8.211.174.191
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+  type: vless
+  server: jl78lp.cf.877774.xyz
+  port: 443
+  uuid: 2c366360-0333-4738-9423-6d5b378e3594
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jpa01.gg9901.uk
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: jpa01.gg9901.uk
 - name: 🇯🇵 日本 (Japan) 08 - xiaobo
   type: ss
-  server: 8.216.9.190
+  server: 8.216.8.135
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 09 - xiaobo
   type: ss
-  server: 84.247.155.196
-  port: 80
+  server: 47.91.2.13
+  port: 5555
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
+  password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 10 - xiaobo
+  type: ss
+  server: 8.216.15.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 11 - xiaobo
+  type: vless
+  server: storage.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: storage.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: storage.plumstatic.com
+- name: 🇯🇵 日本 (Japan) 12 - xiaobo
+  type: ss
+  server: 8.216.3.160
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 13 - xiaobo
+  type: ss
+  server: 8.216.9.41
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 14 - xiaobo
+  type: ss
+  server: 8.216.5.89
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 15 - xiaobo
+  type: ss
+  server: 8.216.8.185
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 16 - xiaobo
+  type: ss
+  server: 8.216.9.15
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 17 - xiaobo
   type: ss
   server: 84.247.155.196
   port: 443
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
   udp: true
-- name: 🇯🇵 日本 (Japan) 11 - xiaobo
+- name: 🇯🇵 日本 (Japan) 18 - xiaobo
+  type: ss
+  server: 47.245.40.193
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 19 - xiaobo
   type: ss
   server: 172.237.13.73
   port: 1080
   cipher: chacha20-ietf-poly1305
   password: 86d13a1c9e334f6b9e0373de70c51847
   udp: true
-- name: 🇯🇵 日本 (Japan) 12 - xiaobo
+- name: 🇯🇵 日本 (Japan) 20 - xiaobo
+  type: ss
+  server: 8.216.11.25
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 21 - xiaobo
+  type: ss
+  server: 47.91.15.175
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 22 - xiaobo
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 23 - xiaobo
   type: vless
   server: files2.plumstatic.com
   port: 443
@@ -95,50 +210,29 @@ proxies:
     path: /ws
     headers:
       Host: files2.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 13 - xiaobo
-  type: vless
-  server: 168.110.21.56
-  port: 18461
-  uuid: 0314428a-6fe4-4f90-ab0e-559ac1f8a190
+- name: 🇯🇵 日本 (Japan) 24 - xiaobo
+  type: vmess
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 14 - xiaobo
-  type: vless
-  server: icook.hk
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-2df.pages.dev
   network: ws
   ws-opts:
-    path: /
+    path: /vmess/
     headers:
-      Host: proxytunnel-2df.pages.dev
-- name: 🇯🇵 日本 (Japan) 15 - xiaobo
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 25 - xiaobo
   type: ss
-  server: 8.216.1.127
+  server: 8.209.245.25
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 16 - xiaobo
-  type: ss
-  server: 8.216.9.41
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 17 - xiaobo
-  type: ss
-  server: 8.216.14.14
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 18 - xiaobo
+- name: 🇯🇵 日本 (Japan) 26 - xiaobo
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -153,388 +247,35 @@ proxies:
     path: /vless
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 19 - xiaobo
-  type: ss
-  server: 47.74.18.249
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 20 - xiaobo
-  type: vless
-  server: 104.16.10.72
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 21 - xiaobo
-  type: vless
-  server: 104.19.59.238
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-1yf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-1yf.pages.dev
-- name: 🇯🇵 日本 (Japan) 22 - xiaobo
-  type: ss
-  server: 8.216.16.102
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 23 - xiaobo
-  type: vless
-  server: 162.159.254.3
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 24 - xiaobo
-  type: vless
-  server: 104.17.132.83
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-54m.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-54m.pages.dev
-- name: 🇯🇵 日本 (Japan) 25 - xiaobo
-  type: vless
-  server: ctcc.cloudflare.seeck.cn
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-8u4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-8u4.pages.dev
-- name: 🇯🇵 日本 (Japan) 26 - xiaobo
-  type: vless
-  server: 104.17.175.77
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-46z.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-46z.pages.dev
 - name: 🇯🇵 日本 (Japan) 27 - xiaobo
   type: ss
-  server: 8.216.8.176
+  server: 172.237.13.73
+  port: 1080
+  cipher: chacha20-ietf-poly1305
+  password: 86d13a1c9e334f6b9e0373de70c51847
+  udp: true
+- name: 🇯🇵 日本 (Japan) 28 - xiaobo
+  type: ss
+  server: 8.216.8.0
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 28 - xiaobo
-  type: vless
-  server: 104.19.34.83
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-7lu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-7lu.pages.dev
 - name: 🇯🇵 日本 (Japan) 29 - xiaobo
   type: ss
-  server: 8.216.5.230
+  server: 8.216.9.142
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 30 - xiaobo
   type: ss
-  server: 168.138.205.100
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
+  server: 8.216.8.176
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 31 - xiaobo
-  type: ss
-  server: 47.91.15.175
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 32 - xiaobo
-  type: ss
-  server: 103.115.18.88
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: 0B3jjobcauNj7T9MQvjvls
-  udp: true
-- name: 🇯🇵 日本 (Japan) 33 - xiaobo
-  type: ss
-  server: 8.209.245.25
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 34 - xiaobo
-  type: vless
-  server: storage.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: storage.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: storage.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 35 - xiaobo
-  type: ss
-  server: 8.216.5.89
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 36 - xiaobo
-  type: ss
-  server: 8.216.15.55
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 37 - xiaobo
-  type: ss
-  server: 8.216.17.19
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 38 - xiaobo
-  type: vless
-  server: cloudflare.182682.xyz
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-bea.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bea.pages.dev
-- name: 🇯🇵 日本 (Japan) 39 - xiaobo
-  type: vless
-  server: 104.26.3.242
-  port: 2083
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-bnp.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bnp.pages.dev
-- name: 🇯🇵 日本 (Japan) 40 - xiaobo
-  type: ss
-  server: 8.216.8.185
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 41 - xiaobo
-  type: ss
-  server: 8.216.18.170
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 42 - xiaobo
-  type: ss
-  server: 8.216.18.167
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 43 - xiaobo
-  type: vless
-  server: 104.18.42.2
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-eab.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-eab.pages.dev
-- name: 🇯🇵 日本 (Japan) 44 - xiaobo
-  type: vless
-  server: files2.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: files2.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: files2.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 45 - xiaobo
-  type: vless
-  server: storage.plumstatic.com
-  port: 443
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: storage.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: storage.plumstatic.com
-- name: 🇯🇵 日本 (Japan) 46 - xiaobo
-  type: ss
-  server: 8.209.221.183
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 47 - xiaobo
-  type: ss
-  server: 47.245.40.193
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 48 - xiaobo
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 49 - xiaobo
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: 161.33.20.255
-- name: 🇯🇵 日本 (Japan) 50 - xiaobo
-  type: ss
-  server: 47.74.49.154
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 51 - xiaobo
-  type: ss
-  server: 8.216.15.30
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 52 - xiaobo
-  type: ss
-  server: 8.216.17.86
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 53 - xiaobo
-  type: vmess
-  server: 161.33.20.255
-  port: 8880
-  uuid: e0856508-d693-450a-a099-455091dc4f25
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: e0856508-d693-450a-a099-455091dc4f25-vm
-    headers:
-      Host: ''
-- name: 🇯🇵 日本 (Japan) 54 - xiaobo
-  type: vless
-  server: 172.66.213.104
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4kl.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4kl.pages.dev
-- name: 🇯🇵 日本 (Japan) 55 - xiaobo
-  type: ss
-  server: 8.216.7.248
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 56 - xiaobo
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -549,105 +290,335 @@ proxies:
     path: /vless
     headers:
       Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 57 - xiaobo
+- name: 🇯🇵 日本 (Japan) 32 - xiaobo
   type: ss
-  server: jpa.123069.xyz
-  port: 53758
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  udp: true
-- name: 🇯🇵 日本 (Japan) 58 - xiaobo
-  type: ss
-  server: 8.211.174.60
+  server: 8.216.16.102
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 59 - xiaobo
+- name: 🇯🇵 日本 (Japan) 33 - xiaobo
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: 161.33.20.255
+- name: 🇯🇵 日本 (Japan) 34 - xiaobo
   type: ss
-  server: 47.91.2.13
+  server: 8.216.8.84
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 60 - xiaobo
+- name: 🇯🇵 日本 (Japan) 35 - xiaobo
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 36 - xiaobo
+  type: ss
+  server: 47.74.0.207
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 37 - xiaobo
+  type: ss
+  server: 8.209.221.90
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 38 - xiaobo
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 39 - xiaobo
+  type: ss
+  server: 8.216.15.55
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 40 - xiaobo
   type: ss
   server: 8.216.17.52
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 61 - xiaobo
+- name: 🇯🇵 日本 (Japan) 41 - xiaobo
+  type: ss
+  server: 8.216.3.83
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 42 - xiaobo
+  type: vless
+  server: 104.16.10.72
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 43 - xiaobo
+  type: vless
+  server: 104.18.32.1
+  port: 443
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: vless.kingdudu.top
+  network: ws
+  ws-opts:
+    path: /vless-cf-ws
+    headers:
+      Host: vless.kingdudu.top
+- name: 🇯🇵 日本 (Japan) 44 - xiaobo
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 45 - xiaobo
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 46 - xiaobo
+  type: ss
+  server: 8.216.18.189
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 47 - xiaobo
+  type: ss
+  server: jpa.123069.xyz
+  port: 53758
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  udp: true
+- name: 🇯🇵 日本 (Japan) 48 - xiaobo
+  type: ss
+  server: 8.209.196.11
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 49 - xiaobo
+  type: ss
+  server: 8.211.131.30
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 50 - xiaobo
+  type: ss
+  server: 47.74.18.249
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 51 - xiaobo
+  type: vless
+  server: 185.200.66.193
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 52 - xiaobo
+  type: vless
+  server: storage.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: storage.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: storage.plumstatic.com
+- name: 🇯🇵 日本 (Japan) 53 - xiaobo
+  type: vless
+  server: files2.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: files2.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: files2.plumstatic.com
+- name: 🇯🇵 日本 (Japan) 54 - xiaobo
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 55 - xiaobo
+  type: vmess
+  server: 168.110.63.247
+  port: 8081
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
+- name: 🇯🇵 日本 (Japan) 56 - xiaobo
+  type: vmess
+  server: 161.33.20.255
+  port: 8880
+  uuid: e0856508-d693-450a-a099-455091dc4f25
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: e0856508-d693-450a-a099-455091dc4f25-vm
+    headers:
+      Host: ''
+- name: 🇯🇵 日本 (Japan) 57 - xiaobo
+  type: ss
+  server: 47.91.15.111
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 58 - xiaobo
+  type: ss
+  server: 8.216.6.223
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇯🇵 日本 (Japan) 59 - xiaobo
   type: ss
   server: 8.216.14.94
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
-- name: 🇯🇵 日本 (Japan) 62 - xiaobo
-  type: ss
-  server: 47.91.18.202
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
+- name: 🇯🇵 日本 (Japan) 60 - xiaobo
+  type: vless
+  server: 62.106.75.37
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 61 - xiaobo
+  type: ss
+  server: 103.115.18.88
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: 0B3jjobcauNj7T9MQvjvls
+  udp: true
+- name: 🇯🇵 日本 (Japan) 62 - xiaobo
+  type: vless
+  server: 162.159.254.3
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 - name: 🇯🇵 日本 (Japan) 63 - xiaobo
   type: ss
-  server: 8.216.10.204
+  server: 8.216.16.98
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 64 - xiaobo
   type: ss
-  server: 8.209.222.150
+  server: 8.209.221.183
   port: 5555
   cipher: aes-256-gcm
   password: '123456'
   udp: true
 - name: 🇯🇵 日本 (Japan) 65 - xiaobo
-  type: vless
-  server: 104.19.35.170
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-eab.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-eab.pages.dev
-- name: 🇯🇵 日本 (Japan) 66 - xiaobo
-  type: vless
-  server: 104.19.17.17
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-3au.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-3au.pages.dev
-- name: 🇯🇵 日本 (Japan) 67 - xiaobo
-  type: vless
-  server: 104.18.47.121
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4ue.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4ue.pages.dev
-- name: 🇯🇵 日本 (Japan) 68 - xiaobo
   type: vmess
   server: 161.33.20.255
   port: 8880
@@ -662,71 +633,7 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 69 - xiaobo
-  type: vless
-  server: 172.66.214.19
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4de.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4de.pages.dev
-- name: 🇯🇵 日本 (Japan) 70 - xiaobo
-  type: ss
-  server: 8.216.8.135
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 71 - xiaobo
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 72 - xiaobo
-  type: vless
-  server: 104.19.51.96
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-mbf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-mbf.pages.dev
-- name: 🇯🇵 日本 (Japan) 73 - xiaobo
-  type: vless
-  server: 104.19.2.56
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-dfq.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-dfq.pages.dev
-- name: 🇯🇵 日本 (Japan) 74 - xiaobo
+- name: 🇯🇵 日本 (Japan) 66 - xiaobo
   type: vmess
   server: 168.110.63.247
   port: 8081
@@ -741,91 +648,7 @@ proxies:
     path: /vless
     headers:
       Host: ''
-- name: 🇯🇵 日本 (Japan) 75 - xiaobo
-  type: ss
-  server: 8.216.18.173
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 76 - xiaobo
-  type: vless
-  server: 104.16.152.254
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4lx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4lx.pages.dev
-- name: 🇯🇵 日本 (Japan) 77 - xiaobo
-  type: ss
-  server: 8.216.18.189
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 78 - xiaobo
-  type: ss
-  server: 172.237.13.73
-  port: 1080
-  cipher: chacha20-ietf-poly1305
-  password: 86d13a1c9e334f6b9e0373de70c51847
-  udp: true
-- name: 🇯🇵 日本 (Japan) 79 - xiaobo
-  type: ss
-  server: ipv4.ap-northeast-1.aws.proxy.moslb.com
-  port: 8087
-  cipher: chacha20-ietf-poly1305
-  password: fuckfuckxjpgfw
-  udp: true
-- name: 🇯🇵 日本 (Japan) 80 - xiaobo
-  type: vless
-  server: 172.66.129.216
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-4qk.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4qk.pages.dev
-- name: 🇯🇵 日本 (Japan) 81 - xiaobo
-  type: ss
-  server: 138.2.6.122
-  port: 10001
-  cipher: aes-128-gcm
-  password: Vk1Zid3Cjybl80vYCWPk/g==
-  udp: true
-- name: 🇯🇵 日本 (Japan) 82 - xiaobo
-  type: vless
-  server: jl78lp.cf.877774.xyz
-  port: 443
-  uuid: 2c366360-0333-4738-9423-6d5b378e3594
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: jpa01.gg9901.uk
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: jpa01.gg9901.uk
-- name: 🇯🇵 日本 (Japan) 83 - xiaobo
-  type: ss
-  server: 8.216.9.142
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 84 - xiaobo
+- name: 🇯🇵 日本 (Japan) 67 - xiaobo
   type: vless
   server: 62.106.70.68
   port: 443
@@ -839,63 +662,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 85 - xiaobo
-  type: vless
-  server: 45.76.208.253
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-6sx.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-6sx.pages.dev
-- name: 🇯🇵 日本 (Japan) 86 - xiaobo
-  type: vless
-  server: 172.66.0.118
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: proxytunnel-8u4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-8u4.pages.dev
-- name: 🇯🇵 日本 (Japan) 87 - xiaobo
-  type: ss
-  server: 8.216.7.10
-  port: 6666
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
-- name: 🇯🇵 日本 (Japan) 88 - xiaobo
-  type: vmess
-  server: 168.110.63.247
-  port: 8081
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 168.110.63.247
-- name: 🇯🇵 日本 (Japan) 89 - xiaobo
-  type: ss
-  server: 8.209.249.190
-  port: 5555
-  cipher: aes-256-gcm
-  password: '123456'
-  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -968,28 +734,6 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 65 - xiaobo
   - 🇯🇵 日本 (Japan) 66 - xiaobo
   - 🇯🇵 日本 (Japan) 67 - xiaobo
-  - 🇯🇵 日本 (Japan) 68 - xiaobo
-  - 🇯🇵 日本 (Japan) 69 - xiaobo
-  - 🇯🇵 日本 (Japan) 70 - xiaobo
-  - 🇯🇵 日本 (Japan) 71 - xiaobo
-  - 🇯🇵 日本 (Japan) 72 - xiaobo
-  - 🇯🇵 日本 (Japan) 73 - xiaobo
-  - 🇯🇵 日本 (Japan) 74 - xiaobo
-  - 🇯🇵 日本 (Japan) 75 - xiaobo
-  - 🇯🇵 日本 (Japan) 76 - xiaobo
-  - 🇯🇵 日本 (Japan) 77 - xiaobo
-  - 🇯🇵 日本 (Japan) 78 - xiaobo
-  - 🇯🇵 日本 (Japan) 79 - xiaobo
-  - 🇯🇵 日本 (Japan) 80 - xiaobo
-  - 🇯🇵 日本 (Japan) 81 - xiaobo
-  - 🇯🇵 日本 (Japan) 82 - xiaobo
-  - 🇯🇵 日本 (Japan) 83 - xiaobo
-  - 🇯🇵 日本 (Japan) 84 - xiaobo
-  - 🇯🇵 日本 (Japan) 85 - xiaobo
-  - 🇯🇵 日本 (Japan) 86 - xiaobo
-  - 🇯🇵 日本 (Japan) 87 - xiaobo
-  - 🇯🇵 日本 (Japan) 88 - xiaobo
-  - 🇯🇵 日本 (Japan) 89 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -1062,27 +806,5 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 65 - xiaobo
   - 🇯🇵 日本 (Japan) 66 - xiaobo
   - 🇯🇵 日本 (Japan) 67 - xiaobo
-  - 🇯🇵 日本 (Japan) 68 - xiaobo
-  - 🇯🇵 日本 (Japan) 69 - xiaobo
-  - 🇯🇵 日本 (Japan) 70 - xiaobo
-  - 🇯🇵 日本 (Japan) 71 - xiaobo
-  - 🇯🇵 日本 (Japan) 72 - xiaobo
-  - 🇯🇵 日本 (Japan) 73 - xiaobo
-  - 🇯🇵 日本 (Japan) 74 - xiaobo
-  - 🇯🇵 日本 (Japan) 75 - xiaobo
-  - 🇯🇵 日本 (Japan) 76 - xiaobo
-  - 🇯🇵 日本 (Japan) 77 - xiaobo
-  - 🇯🇵 日本 (Japan) 78 - xiaobo
-  - 🇯🇵 日本 (Japan) 79 - xiaobo
-  - 🇯🇵 日本 (Japan) 80 - xiaobo
-  - 🇯🇵 日本 (Japan) 81 - xiaobo
-  - 🇯🇵 日本 (Japan) 82 - xiaobo
-  - 🇯🇵 日本 (Japan) 83 - xiaobo
-  - 🇯🇵 日本 (Japan) 84 - xiaobo
-  - 🇯🇵 日本 (Japan) 85 - xiaobo
-  - 🇯🇵 日本 (Japan) 86 - xiaobo
-  - 🇯🇵 日本 (Japan) 87 - xiaobo
-  - 🇯🇵 日本 (Japan) 88 - xiaobo
-  - 🇯🇵 日本 (Japan) 89 - xiaobo
 rules:
 - MATCH,PROXIES
