@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaobo"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaobo",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaobo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 (South Korea) 01 (家宽) - xiaobo"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaobo",
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaobo"
       ],
       "url": "https://www.google.com/generate_204"
     },
