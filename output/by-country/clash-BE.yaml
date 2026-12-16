@@ -1,0 +1,213 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇧🇪 BE 01 - xiaobo
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 02 - xiaobo
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 03 - xiaobo
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 04 - xiaobo
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 05 - xiaobo
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 06 - xiaobo
+  type: vmess
+  server: 82.152.192.110
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 07 - xiaobo
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 08 - xiaobo
+  type: vmess
+  server: 82.152.192.64
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 09 - xiaobo
+  type: vmess
+  server: 82.152.192.118
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 10 - xiaobo
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 11 - xiaobo
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 195.86.42.144
+- name: 🇧🇪 BE 12 - xiaobo
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 13 - xiaobo
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 14 - xiaobo
+  type: vmess
+  server: 82.152.192.21
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇪 BE 15 - xiaobo
+  type: vmess
+  server: 188.191.111.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇧🇪 BE 01 - xiaobo
+  - 🇧🇪 BE 02 - xiaobo
+  - 🇧🇪 BE 03 - xiaobo
+  - 🇧🇪 BE 04 - xiaobo
+  - 🇧🇪 BE 05 - xiaobo
+  - 🇧🇪 BE 06 - xiaobo
+  - 🇧🇪 BE 07 - xiaobo
+  - 🇧🇪 BE 08 - xiaobo
+  - 🇧🇪 BE 09 - xiaobo
+  - 🇧🇪 BE 10 - xiaobo
+  - 🇧🇪 BE 11 - xiaobo
+  - 🇧🇪 BE 12 - xiaobo
+  - 🇧🇪 BE 13 - xiaobo
+  - 🇧🇪 BE 14 - xiaobo
+  - 🇧🇪 BE 15 - xiaobo
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇧🇪 BE 01 - xiaobo
+  - 🇧🇪 BE 02 - xiaobo
+  - 🇧🇪 BE 03 - xiaobo
+  - 🇧🇪 BE 04 - xiaobo
+  - 🇧🇪 BE 05 - xiaobo
+  - 🇧🇪 BE 06 - xiaobo
+  - 🇧🇪 BE 07 - xiaobo
+  - 🇧🇪 BE 08 - xiaobo
+  - 🇧🇪 BE 09 - xiaobo
+  - 🇧🇪 BE 10 - xiaobo
+  - 🇧🇪 BE 11 - xiaobo
+  - 🇧🇪 BE 12 - xiaobo
+  - 🇧🇪 BE 13 - xiaobo
+  - 🇧🇪 BE 14 - xiaobo
+  - 🇧🇪 BE 15 - xiaobo
+rules:
+- MATCH,PROXIES

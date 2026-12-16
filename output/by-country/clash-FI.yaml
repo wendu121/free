@@ -14,14 +14,20 @@ proxies:
   skip-cert-verify: true
 - name: 🇫🇮 FI 02 - xiaobo
   type: vless
-  server: leviko-fi6479.shopingggg.ir
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  server: 65.109.182.74
+  port: 8585
+  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: hy.cksurge.ir
 - name: 🇫🇮 FI 03 - xiaobo
+  type: ss
+  server: 213.176.92.148
+  port: 40647
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  udp: true
+- name: 🇫🇮 FI 04 - xiaobo
   type: vless
   server: 95.216.27.15
   port: 2054
@@ -33,29 +39,6 @@ proxies:
     public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
   servername: www.google.com
   client-fingerprint: chrome
-- name: 🇫🇮 FI 04 - xiaobo
-  type: ss
-  server: 213.176.92.148
-  port: 40647
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  udp: true
-- name: 🇫🇮 FI 05 - xiaobo
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇫🇮 FI 06 - xiaobo
-  type: vless
-  server: 65.109.182.74
-  port: 8585
-  uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
-  udp: true
-  tls: false
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,8 +48,6 @@ proxy-groups:
   - 🇫🇮 FI 02 - xiaobo
   - 🇫🇮 FI 03 - xiaobo
   - 🇫🇮 FI 04 - xiaobo
-  - 🇫🇮 FI 05 - xiaobo
-  - 🇫🇮 FI 06 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -76,7 +57,5 @@ proxy-groups:
   - 🇫🇮 FI 02 - xiaobo
   - 🇫🇮 FI 03 - xiaobo
   - 🇫🇮 FI 04 - xiaobo
-  - 🇫🇮 FI 05 - xiaobo
-  - 🇫🇮 FI 06 - xiaobo
 rules:
 - MATCH,PROXIES

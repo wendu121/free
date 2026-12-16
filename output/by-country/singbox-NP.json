@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - xiaobo",
+        "🇳🇵 NP 02 - xiaobo",
+        "🇳🇵 NP 03 - xiaobo",
+        "🇳🇵 NP 04 - xiaobo",
+        "🇳🇵 NP 05 - xiaobo",
+        "🇳🇵 NP 06 - xiaobo",
+        "🇳🇵 NP 07 - xiaobo",
+        "🇳🇵 NP 08 - xiaobo"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - xiaobo",
+        "🇳🇵 NP 02 - xiaobo",
+        "🇳🇵 NP 03 - xiaobo",
+        "🇳🇵 NP 04 - xiaobo",
+        "🇳🇵 NP 05 - xiaobo",
+        "🇳🇵 NP 06 - xiaobo",
+        "🇳🇵 NP 07 - xiaobo",
+        "🇳🇵 NP 08 - xiaobo"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
