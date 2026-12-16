@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
+  servername: ''
 - name: 🇱🇻 LV 02 - xiaobo
   type: vmess
   server: 87.82.206.17
@@ -25,64 +25,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.82.206.17
+  servername: ''
 - name: 🇱🇻 LV 03 - xiaobo
   type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 04 - xiaobo
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 05 - xiaobo
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 06 - xiaobo
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 07 - xiaobo
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.15
-- name: 🇱🇻 LV 08 - xiaobo
-  type: vmess
   server: 87.82.206.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -92,28 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇻 LV 09 - xiaobo
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇻 LV 10 - xiaobo
-  type: vmess
-  server: 87.82.206.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.82.206.17
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,13 +45,6 @@ proxy-groups:
   - 🇱🇻 LV 01 - xiaobo
   - 🇱🇻 LV 02 - xiaobo
   - 🇱🇻 LV 03 - xiaobo
-  - 🇱🇻 LV 04 - xiaobo
-  - 🇱🇻 LV 05 - xiaobo
-  - 🇱🇻 LV 06 - xiaobo
-  - 🇱🇻 LV 07 - xiaobo
-  - 🇱🇻 LV 08 - xiaobo
-  - 🇱🇻 LV 09 - xiaobo
-  - 🇱🇻 LV 10 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -137,12 +53,5 @@ proxy-groups:
   - 🇱🇻 LV 01 - xiaobo
   - 🇱🇻 LV 02 - xiaobo
   - 🇱🇻 LV 03 - xiaobo
-  - 🇱🇻 LV 04 - xiaobo
-  - 🇱🇻 LV 05 - xiaobo
-  - 🇱🇻 LV 06 - xiaobo
-  - 🇱🇻 LV 07 - xiaobo
-  - 🇱🇻 LV 08 - xiaobo
-  - 🇱🇻 LV 09 - xiaobo
-  - 🇱🇻 LV 10 - xiaobo
 rules:
 - MATCH,PROXIES
