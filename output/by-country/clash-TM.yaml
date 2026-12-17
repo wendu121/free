@@ -4,9 +4,9 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇴 CO 01 - xiaobo
+- name: 🇹🇲 TM 01 - xiaobo
   type: vmess
-  server: 78.105.114.15
+  server: 212.60.154.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,11 +14,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 78.105.114.15
-- name: 🇨🇴 CO 02 - xiaobo
+  servername: 212.60.154.15
+- name: 🇹🇲 TM 02 - xiaobo
   type: vmess
-  server: 78.105.114.15
+  server: 212.60.154.15
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 212.60.154.15
+- name: 🇹🇲 TM 03 - xiaobo
+  type: vmess
+  server: 212.60.154.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -26,9 +37,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇴 CO 03 - xiaobo
+- name: 🇹🇲 TM 04 - xiaobo
   type: vmess
-  server: 78.105.114.15
+  server: 212.60.154.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -36,22 +47,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 78.105.114.15
+  servername: 212.60.154.15
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇴 CO 01 - xiaobo
-  - 🇨🇴 CO 02 - xiaobo
-  - 🇨🇴 CO 03 - xiaobo
+  - 🇹🇲 TM 01 - xiaobo
+  - 🇹🇲 TM 02 - xiaobo
+  - 🇹🇲 TM 03 - xiaobo
+  - 🇹🇲 TM 04 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇴 CO 01 - xiaobo
-  - 🇨🇴 CO 02 - xiaobo
-  - 🇨🇴 CO 03 - xiaobo
+  - 🇹🇲 TM 01 - xiaobo
+  - 🇹🇲 TM 02 - xiaobo
+  - 🇹🇲 TM 03 - xiaobo
+  - 🇹🇲 TM 04 - xiaobo
 rules:
 - MATCH,PROXIES
