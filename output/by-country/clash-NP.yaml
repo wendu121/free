@@ -14,11 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 02 - xiaobo
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,8 +50,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇳🇵 NP 05 - xiaobo
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -72,8 +72,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇳🇵 NP 07 - xiaobo
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -124,7 +124,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: 147.136.86.8
+- name: 🇳🇵 NP 12 - xiaobo
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: ''
+- name: 🇳🇵 NP 13 - xiaobo
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -141,6 +163,8 @@ proxy-groups:
   - 🇳🇵 NP 09 - xiaobo
   - 🇳🇵 NP 10 - xiaobo
   - 🇳🇵 NP 11 - xiaobo
+  - 🇳🇵 NP 12 - xiaobo
+  - 🇳🇵 NP 13 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -157,5 +181,7 @@ proxy-groups:
   - 🇳🇵 NP 09 - xiaobo
   - 🇳🇵 NP 10 - xiaobo
   - 🇳🇵 NP 11 - xiaobo
+  - 🇳🇵 NP 12 - xiaobo
+  - 🇳🇵 NP 13 - xiaobo
 rules:
 - MATCH,PROXIES
