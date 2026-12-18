@@ -13,28 +13,6 @@ proxies:
   udp: true
 - name: 🇪🇸 西班牙 (Spain) 02 - xiaobo
   type: vmess
-  server: 151.247.78.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 03 - xiaobo
-  type: vmess
-  server: 151.247.78.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.24
-- name: 🇪🇸 西班牙 (Spain) 04 - xiaobo
-  type: vmess
   server: 80.174.120.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,23 +22,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 80.174.120.17
-- name: 🇪🇸 西班牙 (Spain) 05 - xiaobo
-  type: ss
-  server: 93.177.115.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 06 - xiaobo
-  type: ss
-  server: 93.177.115.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 07 - xiaobo
+- name: 🇪🇸 西班牙 (Spain) 03 - xiaobo
   type: vmess
-  server: 151.247.78.24
+  server: 151.247.78.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,8 +32,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇪🇸 西班牙 (Spain) 08 - xiaobo
+  servername: 151.247.78.51
+- name: 🇪🇸 西班牙 (Spain) 04 - xiaobo
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.24
+- name: 🇪🇸 西班牙 (Spain) 05 - xiaobo
   type: vmess
   server: 151.247.78.24
   port: 11371
@@ -80,25 +55,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇪🇸 西班牙 (Spain) 09 - xiaobo
-  type: ss
-  server: 93.177.115.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇸 西班牙 (Spain) 10 - xiaobo
-  type: vmess
-  server: 151.247.78.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.78.15
-- name: 🇪🇸 西班牙 (Spain) 11 - xiaobo
+- name: 🇪🇸 西班牙 (Spain) 06 - xiaobo
   type: vmess
   server: 151.247.78.24
   port: 11371
@@ -109,6 +66,57 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.78.24
+- name: 🇪🇸 西班牙 (Spain) 07 - xiaobo
+  type: vmess
+  server: 151.247.78.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.15
+- name: 🇪🇸 西班牙 (Spain) 08 - xiaobo
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.24
+- name: 🇪🇸 西班牙 (Spain) 09 - xiaobo
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 93.177.115.24
+- name: 🇪🇸 西班牙 (Spain) 10 - xiaobo
+  type: ss
+  server: 93.177.115.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 西班牙 (Spain) 11 - xiaobo
+  type: vmess
+  server: 93.177.115.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇪🇸 西班牙 (Spain) 12 - xiaobo
   type: vmess
   server: 151.247.78.24
@@ -119,17 +127,39 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.78.24
+  servername: ''
 - name: 🇪🇸 西班牙 (Spain) 13 - xiaobo
+  type: vmess
+  server: 151.247.78.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.51
+- name: 🇪🇸 西班牙 (Spain) 14 - xiaobo
   type: ss
-  server: 93.177.115.18
+  server: 93.177.115.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇪🇸 西班牙 (Spain) 14 - xiaobo
+- name: 🇪🇸 西班牙 (Spain) 15 - xiaobo
   type: vmess
-  server: 93.177.115.78
+  server: 151.247.78.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.53
+- name: 🇪🇸 西班牙 (Spain) 16 - xiaobo
+  type: vmess
+  server: 151.247.78.51
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -138,9 +168,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇸 西班牙 (Spain) 15 - xiaobo
+- name: 🇪🇸 西班牙 (Spain) 17 - xiaobo
   type: vmess
-  server: 151.247.78.15
+  server: 151.247.78.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -148,7 +178,36 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.78.15
+  servername: 151.247.78.24
+- name: 🇪🇸 西班牙 (Spain) 18 - xiaobo
+  type: vmess
+  server: 151.247.78.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇸 西班牙 (Spain) 19 - xiaobo
+  type: vmess
+  server: 151.247.78.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.78.53
+- name: 🇪🇸 西班牙 (Spain) 20 - xiaobo
+  type: ss
+  server: 93.177.115.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -169,6 +228,11 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 13 - xiaobo
   - 🇪🇸 西班牙 (Spain) 14 - xiaobo
   - 🇪🇸 西班牙 (Spain) 15 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 16 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 17 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 18 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 19 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 20 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -189,5 +253,10 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 13 - xiaobo
   - 🇪🇸 西班牙 (Spain) 14 - xiaobo
   - 🇪🇸 西班牙 (Spain) 15 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 16 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 17 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 18 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 19 - xiaobo
+  - 🇪🇸 西班牙 (Spain) 20 - xiaobo
 rules:
 - MATCH,PROXIES
