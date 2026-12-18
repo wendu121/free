@@ -6,26 +6,44 @@ log-level: info
 proxies:
 - name: 🇨🇭 CH 01 - xiaobo
   type: ss
-  server: 23.166.88.63
+  server: 186.190.215.207
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 02 - xiaobo
   type: ss
-  server: 23.166.88.127
+  server: 79.127.184.117
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 03 - xiaobo
+  type: vmess
+  server: 23.166.88.7
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.7
+- name: 🇨🇭 CH 04 - xiaobo
   type: ss
-  server: 79.127.184.75
+  server: 23.166.88.147
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 04 - xiaobo
+- name: 🇨🇭 CH 05 - xiaobo
+  type: ss
+  server: 23.166.88.3
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 06 - xiaobo
   type: vmess
   server: 23.166.88.92
   port: 1270
@@ -36,28 +54,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 23.166.88.92
-- name: 🇨🇭 CH 05 - xiaobo
-  type: ss
-  server: 23.166.88.65
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 06 - xiaobo
-  type: ss
-  server: 178.94.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇨🇭 CH 07 - xiaobo
-  type: ss
-  server: 79.127.184.104
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 08 - xiaobo
   type: vmess
   server: 23.166.88.92
   port: 1270
@@ -67,17 +64,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 23.166.88.92
+- name: 🇨🇭 CH 08 - xiaobo
+  type: ss
+  server: 186.190.215.60
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 09 - xiaobo
   type: ss
-  server: 79.127.184.118
+  server: 23.166.88.65
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 10 - xiaobo
   type: vmess
-  server: 178.83.209.51
+  server: 178.83.209.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -85,7 +89,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 178.83.209.42
 - name: 🇨🇭 CH 11 - xiaobo
   type: ss
   server: 82.153.233.45
@@ -95,18 +99,22 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 12 - xiaobo
   type: ss
-  server: 186.190.215.177
+  server: 79.127.184.118
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 13 - xiaobo
-  type: ss
-  server: 79.127.184.116
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.83.209.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.42
 - name: 🇨🇭 CH 14 - xiaobo
   type: vmess
   server: 23.166.88.92
@@ -120,103 +128,118 @@ proxies:
   servername: 23.166.88.92
 - name: 🇨🇭 CH 15 - xiaobo
   type: ss
-  server: 82.153.233.63
+  server: 149.50.214.4
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 16 - xiaobo
   type: ss
-  server: 186.190.215.207
+  server: 149.50.214.5
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 17 - xiaobo
   type: ss
-  server: 186.190.215.207
+  server: 178.94.213.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 18 - xiaobo
   type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
-  udp: true
-- name: 🇨🇭 CH 19 - xiaobo
-  type: ss
-  server: 149.50.214.5
+  server: 79.127.184.104
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇭 CH 19 - xiaobo
+  type: vmess
+  server: 186.190.215.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.190.215.240
 - name: 🇨🇭 CH 20 - xiaobo
   type: ss
-  server: 23.166.88.3
+  server: 149.50.214.2
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 21 - xiaobo
-  type: ss
-  server: 23.166.88.147
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 186.190.215.240
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 186.190.215.240
 - name: 🇨🇭 CH 22 - xiaobo
-  type: ss
-  server: 186.190.215.60
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 23 - xiaobo
   type: ss
   server: 186.190.215.177
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇨🇭 CH 23 - xiaobo
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇨🇭 CH 24 - xiaobo
-  type: ss
-  server: 186.190.215.60
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 178.83.209.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.83.209.51
 - name: 🇨🇭 CH 25 - xiaobo
+  type: vmess
+  server: 23.166.88.7
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 23.166.88.7
+- name: 🇨🇭 CH 26 - xiaobo
   type: ss
-  server: 186.190.215.124
+  server: 23.166.88.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇨🇭 CH 26 - xiaobo
-  type: vmess
-  server: 186.190.215.237
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇨🇭 CH 27 - xiaobo
-  type: vmess
-  server: 23.166.88.92
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 23.166.88.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 23.166.88.92
+- name: 🇨🇭 CH 28 - xiaobo
+  type: ss
+  server: 178.94.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -249,6 +272,7 @@ proxy-groups:
   - 🇨🇭 CH 25 - xiaobo
   - 🇨🇭 CH 26 - xiaobo
   - 🇨🇭 CH 27 - xiaobo
+  - 🇨🇭 CH 28 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -281,5 +305,6 @@ proxy-groups:
   - 🇨🇭 CH 25 - xiaobo
   - 🇨🇭 CH 26 - xiaobo
   - 🇨🇭 CH 27 - xiaobo
+  - 🇨🇭 CH 28 - xiaobo
 rules:
 - MATCH,PROXIES

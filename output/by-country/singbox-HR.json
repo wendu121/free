@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇷 HR 01 - xiaobo"
+        "🇭🇷 HR 01 - xiaobo",
+        "🇭🇷 HR 02 - xiaobo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇷 HR 01 - xiaobo"
+        "🇭🇷 HR 01 - xiaobo",
+        "🇭🇷 HR 02 - xiaobo"
       ],
       "url": "https://www.google.com/generate_204"
     },
