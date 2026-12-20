@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇳🇵 NP 01 - xiaobo
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -25,7 +25,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇳🇵 NP 03 - xiaobo
   type: vmess
   server: 147.136.86.6
@@ -36,18 +36,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: None
 - name: 🇳🇵 NP 04 - xiaobo
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 05 - xiaobo
   type: vmess
   server: 147.136.86.6
@@ -61,41 +61,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 06 - xiaobo
   type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 07 - xiaobo
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇳🇵 NP 08 - xiaobo
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 09 - xiaobo
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -103,28 +70,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇳🇵 NP 10 - xiaobo
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇳🇵 NP 11 - xiaobo
-  type: vmess
-  server: 147.136.86.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -136,11 +81,6 @@ proxy-groups:
   - 🇳🇵 NP 04 - xiaobo
   - 🇳🇵 NP 05 - xiaobo
   - 🇳🇵 NP 06 - xiaobo
-  - 🇳🇵 NP 07 - xiaobo
-  - 🇳🇵 NP 08 - xiaobo
-  - 🇳🇵 NP 09 - xiaobo
-  - 🇳🇵 NP 10 - xiaobo
-  - 🇳🇵 NP 11 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -152,10 +92,5 @@ proxy-groups:
   - 🇳🇵 NP 04 - xiaobo
   - 🇳🇵 NP 05 - xiaobo
   - 🇳🇵 NP 06 - xiaobo
-  - 🇳🇵 NP 07 - xiaobo
-  - 🇳🇵 NP 08 - xiaobo
-  - 🇳🇵 NP 09 - xiaobo
-  - 🇳🇵 NP 10 - xiaobo
-  - 🇳🇵 NP 11 - xiaobo
 rules:
 - MATCH,PROXIES

@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 VN 01 (家宽) - xiaobo"
+        "🇦🇱 AL 01 - xiaobo",
+        "🇦🇱 AL 02 - xiaobo",
+        "🇦🇱 AL 03 - xiaobo",
+        "🇦🇱 AL 04 - xiaobo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 VN 01 (家宽) - xiaobo"
+        "🇦🇱 AL 01 - xiaobo",
+        "🇦🇱 AL 02 - xiaobo",
+        "🇦🇱 AL 03 - xiaobo",
+        "🇦🇱 AL 04 - xiaobo"
       ],
       "url": "https://www.google.com/generate_204"
     },
