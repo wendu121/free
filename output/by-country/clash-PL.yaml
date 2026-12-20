@@ -23,45 +23,37 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 03 - xiaobo
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  type: ss
+  server: 178.95.224.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - xiaobo
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.95.224.8
-- name: 🇵🇱 PL 05 - xiaobo
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇵🇱 PL 06 - xiaobo
   type: vless
-  server: 144.31.171.20
+  server: 144.31.171.1
   port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
   udp: true
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 05 - xiaobo
+  type: vless
+  server: 78.232.2.237
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 06 - xiaobo
+  type: ss
+  server: 84.20.4.84
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇵🇱 PL 07 - xiaobo
   type: vless
   server: 144.31.171.12
@@ -73,15 +65,6 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 08 - xiaobo
   type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 09 - xiaobo
-  type: vless
   server: 144.31.171.20
   port: 443
   uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
@@ -89,6 +72,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 09 - xiaobo
+  type: vmess
+  server: 178.95.224.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇵🇱 PL 10 - xiaobo
   type: vless
   server: 144.31.171.1
@@ -99,42 +93,6 @@ proxies:
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 11 - xiaobo
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 12 - xiaobo
-  type: vmess
-  server: 84.20.4.84
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇵🇱 PL 13 - xiaobo
-  type: vless
-  server: 144.31.171.1
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 14 - xiaobo
-  type: ss
-  server: 178.95.224.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇵🇱 PL 15 - xiaobo
   type: vmess
   server: 178.95.224.6
   port: 11371
@@ -145,18 +103,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇵🇱 PL 16 - xiaobo
-  type: vmess
-  server: 178.95.224.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇵🇱 PL 12 - xiaobo
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.95.224.15
-- name: 🇵🇱 PL 17 - xiaobo
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 13 - xiaobo
   type: vless
   server: 144.31.171.1
   port: 443
@@ -165,13 +121,89 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: pl2.omgcloud.ru
-- name: 🇵🇱 PL 18 - xiaobo
-  type: ss
-  server: 84.20.4.84
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇵🇱 PL 14 - xiaobo
+  type: vless
+  server: 212.189.119.153
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 15 - xiaobo
+  type: vmess
+  server: 84.20.4.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇱 PL 16 - xiaobo
+  type: vless
+  server: 78.232.4.117
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 17 - xiaobo
+  type: vless
+  server: 78.232.32.197
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 18 - xiaobo
+  type: vless
+  server: 144.31.171.1
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 19 - xiaobo
+  type: vless
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: pl2.omgcloud.ru
+- name: 🇵🇱 PL 20 - xiaobo
+  type: vless
+  server: 212.189.119.151
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 21 - xiaobo
+  type: vless
+  server: 78.232.4.205
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
+- name: 🇵🇱 PL 22 - xiaobo
+  type: vless
+  server: 78.232.5.178
+  port: 443
+  uuid: 7b7eb5c3-dc0c-4019-ac34-1aabea0cbe30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: a7hyvz.qevdul.ir
 proxy-groups:
 - name: PROXIES
   type: select
@@ -195,6 +227,10 @@ proxy-groups:
   - 🇵🇱 PL 16 - xiaobo
   - 🇵🇱 PL 17 - xiaobo
   - 🇵🇱 PL 18 - xiaobo
+  - 🇵🇱 PL 19 - xiaobo
+  - 🇵🇱 PL 20 - xiaobo
+  - 🇵🇱 PL 21 - xiaobo
+  - 🇵🇱 PL 22 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -218,5 +254,9 @@ proxy-groups:
   - 🇵🇱 PL 16 - xiaobo
   - 🇵🇱 PL 17 - xiaobo
   - 🇵🇱 PL 18 - xiaobo
+  - 🇵🇱 PL 19 - xiaobo
+  - 🇵🇱 PL 20 - xiaobo
+  - 🇵🇱 PL 21 - xiaobo
+  - 🇵🇱 PL 22 - xiaobo
 rules:
 - MATCH,PROXIES
