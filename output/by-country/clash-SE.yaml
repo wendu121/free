@@ -5,91 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - xiaobo
-  type: ss
-  server: 151.247.88.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 02 - xiaobo
   type: vmess
-  server: 151.247.88.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 03 - xiaobo
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.62
-- name: 🇸🇪 SE 04 - xiaobo
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 05 - xiaobo
-  type: vmess
-  server: 45.159.13.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 06 - xiaobo
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.62
-- name: 🇸🇪 SE 07 - xiaobo
-  type: ss
-  server: 45.159.13.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 08 - xiaobo
-  type: ss
-  server: 45.159.13.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 09 - xiaobo
-  type: vmess
-  server: 151.247.88.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 10 - xiaobo
-  type: vmess
-  server: 151.247.88.60
+  server: 151.247.88.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -97,41 +14,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.60
-- name: 🇸🇪 SE 11 - xiaobo
-  type: vmess
-  server: 151.247.88.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 12 - xiaobo
-  type: vmess
-  server: 62.93.166.148
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 13 - xiaobo
-  type: vmess
-  server: 151.247.88.53
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇪 SE 02 - xiaobo
+  type: ss
+  server: 45.159.13.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.247.88.53
-- name: 🇸🇪 SE 14 - xiaobo
+- name: 🇸🇪 SE 03 - xiaobo
   type: vmess
   server: 45.159.13.6
   port: 11371
@@ -142,18 +33,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇪 SE 15 - xiaobo
-  type: vmess
-  server: 151.247.88.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇸🇪 SE 04 - xiaobo
+  type: ss
+  server: 151.247.88.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇸🇪 SE 16 - xiaobo
+- name: 🇸🇪 SE 05 - xiaobo
   type: vmess
   server: 151.247.88.69
   port: 11371
@@ -164,10 +51,122 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.247.88.69
-- name: 🇸🇪 SE 17 - xiaobo
+- name: 🇸🇪 SE 06 - xiaobo
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.35
+- name: 🇸🇪 SE 07 - xiaobo
+  type: vmess
+  server: 151.247.88.60
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.60
+- name: 🇸🇪 SE 08 - xiaobo
+  type: vmess
+  server: 151.247.88.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 09 - xiaobo
+  type: ss
+  server: 151.247.88.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 10 - xiaobo
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 11 - xiaobo
+  type: vmess
+  server: 45.159.13.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 12 - xiaobo
+  type: ss
+  server: 151.247.88.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 13 - xiaobo
+  type: vmess
+  server: 151.247.88.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.247.88.35
+- name: 🇸🇪 SE 14 - xiaobo
   type: vmess
   server: 151.247.88.87
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 15 - xiaobo
+  type: vless
+  server: 89.22.224.146
+  port: 43788
+  uuid: 6fbd9bd1-ccd4-4e2f-a918-a0f871965763
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: ke859ch2gse1iery3hiz.e3q4a5mjld11kpj0zj8dq.workers.dev
+- name: 🇸🇪 SE 16 - xiaobo
+  type: vmess
+  server: 62.93.166.169
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇪 SE 17 - xiaobo
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -188,7 +187,7 @@ proxies:
   servername: None
 - name: 🇸🇪 SE 19 - xiaobo
   type: vmess
-  server: 151.247.88.53
+  server: 62.93.166.148
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -196,10 +195,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.53
+  servername: ''
 - name: 🇸🇪 SE 20 - xiaobo
   type: vmess
-  server: 151.247.88.60
+  server: 151.247.88.33
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -207,18 +206,18 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.60
+  servername: 151.247.88.33
 - name: 🇸🇪 SE 21 - xiaobo
   type: vmess
-  server: 151.247.88.60
-  port: 11371
+  server: 62.93.166.184
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.247.88.60
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select

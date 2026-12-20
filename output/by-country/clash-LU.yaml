@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🇱🇺 LU 01 - xiaobo
   type: vmess
-  server: 158.173.198.8
+  server: 158.173.198.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -17,15 +17,15 @@ proxies:
   servername: ''
 - name: 🇱🇺 LU 02 - xiaobo
   type: vmess
-  server: 158.173.198.17
-  port: 1270
+  server: 158.173.198.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 158.173.198.15
 - name: 🇱🇺 LU 03 - xiaobo
   type: ss
   server: 158.173.198.9
@@ -34,6 +34,17 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇱🇺 LU 04 - xiaobo
+  type: vmess
+  server: 158.173.198.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇺 LU 05 - xiaobo
   type: vmess
   server: 158.173.198.17
   port: 1270
@@ -44,6 +55,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇺 LU 06 - xiaobo
+  type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +75,8 @@ proxy-groups:
   - 🇱🇺 LU 02 - xiaobo
   - 🇱🇺 LU 03 - xiaobo
   - 🇱🇺 LU 04 - xiaobo
+  - 🇱🇺 LU 05 - xiaobo
+  - 🇱🇺 LU 06 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +86,7 @@ proxy-groups:
   - 🇱🇺 LU 02 - xiaobo
   - 🇱🇺 LU 03 - xiaobo
   - 🇱🇺 LU 04 - xiaobo
+  - 🇱🇺 LU 05 - xiaobo
+  - 🇱🇺 LU 06 - xiaobo
 rules:
 - MATCH,PROXIES
