@@ -6,35 +6,6 @@ log-level: info
 proxies:
 - name: 🇮🇪 IE 01 - xiaobo
   type: vmess
-  server: 151.245.149.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.149.8
-- name: 🇮🇪 IE 02 - xiaobo
-  type: vmess
-  server: 151.245.149.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.149.17
-- name: 🇮🇪 IE 03 - xiaobo
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇪 IE 04 - xiaobo
-  type: vmess
   server: 151.245.149.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -44,7 +15,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇪 IE 05 - xiaobo
+- name: 🇮🇪 IE 02 - xiaobo
+  type: vmess
+  server: 151.245.149.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.245.149.8
+- name: 🇮🇪 IE 03 - xiaobo
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇪 IE 04 - xiaobo
   type: vmess
   server: 151.245.149.15
   port: 11371
@@ -55,18 +44,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇪 IE 06 - xiaobo
-  type: vmess
-  server: 151.245.149.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.245.149.17
-- name: 🇮🇪 IE 07 - xiaobo
+- name: 🇮🇪 IE 05 - xiaobo
   type: vmess
   server: 149.34.243.244
   port: 1270
@@ -87,8 +65,6 @@ proxy-groups:
   - 🇮🇪 IE 03 - xiaobo
   - 🇮🇪 IE 04 - xiaobo
   - 🇮🇪 IE 05 - xiaobo
-  - 🇮🇪 IE 06 - xiaobo
-  - 🇮🇪 IE 07 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -99,7 +75,5 @@ proxy-groups:
   - 🇮🇪 IE 03 - xiaobo
   - 🇮🇪 IE 04 - xiaobo
   - 🇮🇪 IE 05 - xiaobo
-  - 🇮🇪 IE 06 - xiaobo
-  - 🇮🇪 IE 07 - xiaobo
 rules:
 - MATCH,PROXIES
