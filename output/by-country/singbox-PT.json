@@ -6,14 +6,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇵🇹 PT 01 - xiaobo"
+        "🇵🇹 PT 01 - xiaobo",
+        "🇵🇹 PT 02 - xiaobo",
+        "🇵🇹 PT 03 - xiaobo",
+        "🇵🇹 PT 04 - xiaobo",
+        "🇵🇹 PT 05 - xiaobo",
+        "🇵🇹 PT 06 - xiaobo"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇵🇹 PT 01 - xiaobo"
+        "🇵🇹 PT 01 - xiaobo",
+        "🇵🇹 PT 02 - xiaobo",
+        "🇵🇹 PT 03 - xiaobo",
+        "🇵🇹 PT 04 - xiaobo",
+        "🇵🇹 PT 05 - xiaobo",
+        "🇵🇹 PT 06 - xiaobo"
       ],
       "url": "https://www.google.com/generate_204"
     },

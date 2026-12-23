@@ -17,20 +17,6 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇻🇳 VN 02 - xiaobo
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 03 - xiaobo
-  type: ss
-  server: 123.31.38.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇻🇳 VN 04 - xiaobo
   type: vless
   server: 150.95.109.109
   port: 2086
@@ -38,6 +24,13 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇻🇳 VN 03 - xiaobo
+  type: ss
+  server: 123.31.38.177
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -46,7 +39,6 @@ proxy-groups:
   - 🇻🇳 VN 01 - xiaobo
   - 🇻🇳 VN 02 - xiaobo
   - 🇻🇳 VN 03 - xiaobo
-  - 🇻🇳 VN 04 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -55,6 +47,5 @@ proxy-groups:
   - 🇻🇳 VN 01 - xiaobo
   - 🇻🇳 VN 02 - xiaobo
   - 🇻🇳 VN 03 - xiaobo
-  - 🇻🇳 VN 04 - xiaobo
 rules:
 - MATCH,PROXIES
