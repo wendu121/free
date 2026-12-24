@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇲🇩 MD 02 - xiaobo
   type: vmess
-  server: 158.173.196.79
+  server: 158.173.196.70
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -24,18 +24,7 @@ proxies:
   servername: ''
 - name: 🇲🇩 MD 03 - xiaobo
   type: vmess
-  server: 158.173.196.72
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 158.173.196.72
-- name: 🇲🇩 MD 04 - xiaobo
-  type: vmess
-  server: 158.173.196.70
+  server: 158.173.196.79
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -44,7 +33,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇩 MD 05 - xiaobo
+- name: 🇲🇩 MD 04 - xiaobo
   type: ss
   server: 158.173.196.73
   port: 19999
@@ -60,7 +49,6 @@ proxy-groups:
   - 🇲🇩 MD 02 - xiaobo
   - 🇲🇩 MD 03 - xiaobo
   - 🇲🇩 MD 04 - xiaobo
-  - 🇲🇩 MD 05 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -70,6 +58,5 @@ proxy-groups:
   - 🇲🇩 MD 02 - xiaobo
   - 🇲🇩 MD 03 - xiaobo
   - 🇲🇩 MD 04 - xiaobo
-  - 🇲🇩 MD 05 - xiaobo
 rules:
 - MATCH,PROXIES

@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - xiaobo
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 02 - xiaobo
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -14,18 +21,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.8
-- name: 🇲🇽 MX 02 - xiaobo
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇲🇽 MX 03 - xiaobo
   type: vmess
   server: 151.242.20.33
@@ -36,33 +32,30 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.33
+  servername: xmfhlpy.com
 - name: 🇲🇽 MX 04 - xiaobo
   type: vmess
-  server: 151.242.20.24
-  port: 11371
+  server: 151.242.20.35
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇲🇽 MX 05 - xiaobo
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 151.242.20.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇲🇽 MX 06 - xiaobo
-  type: ss
-  server: 151.242.20.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 07 - xiaobo
   type: vmess
   server: 151.242.20.24
   port: 11371
@@ -73,29 +66,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 08 - xiaobo
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.15
-- name: 🇲🇽 MX 09 - xiaobo
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 10 - xiaobo
+- name: 🇲🇽 MX 07 - xiaobo
   type: vmess
   server: 151.242.20.33
   port: 11371
@@ -106,36 +77,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 11 - xiaobo
-  type: vmess
-  server: 151.242.20.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 12 - xiaobo
-  type: ss
-  server: 151.242.20.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 13 - xiaobo
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 14 - xiaobo
+- name: 🇲🇽 MX 08 - xiaobo
   type: vmess
   server: 151.242.20.6
   port: 11371
@@ -145,15 +87,22 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇲🇽 MX 15 - xiaobo
+  servername: None
+- name: 🇲🇽 MX 09 - xiaobo
   type: ss
-  server: 151.242.20.36
+  server: 151.242.20.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 16 - xiaobo
+- name: 🇲🇽 MX 10 - xiaobo
+  type: ss
+  server: 151.242.20.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 11 - xiaobo
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -164,28 +113,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.242.20.8
-- name: 🇲🇽 MX 17 - xiaobo
+- name: 🇲🇽 MX 12 - xiaobo
   type: vmess
-  server: 151.242.20.24
-  port: 11371
+  server: 151.242.20.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.242.20.24
-- name: 🇲🇽 MX 18 - xiaobo
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 19 - xiaobo
+  servername: ''
+- name: 🇲🇽 MX 13 - xiaobo
   type: vmess
-  server: 151.242.20.6
-  port: 11371
+  server: 151.242.20.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -193,9 +135,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇲🇽 MX 20 - xiaobo
+- name: 🇲🇽 MX 14 - xiaobo
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 15 - xiaobo
   type: vmess
-  server: 151.242.20.15
+  server: 151.242.20.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -224,11 +173,6 @@ proxy-groups:
   - 🇲🇽 MX 13 - xiaobo
   - 🇲🇽 MX 14 - xiaobo
   - 🇲🇽 MX 15 - xiaobo
-  - 🇲🇽 MX 16 - xiaobo
-  - 🇲🇽 MX 17 - xiaobo
-  - 🇲🇽 MX 18 - xiaobo
-  - 🇲🇽 MX 19 - xiaobo
-  - 🇲🇽 MX 20 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -249,10 +193,5 @@ proxy-groups:
   - 🇲🇽 MX 13 - xiaobo
   - 🇲🇽 MX 14 - xiaobo
   - 🇲🇽 MX 15 - xiaobo
-  - 🇲🇽 MX 16 - xiaobo
-  - 🇲🇽 MX 17 - xiaobo
-  - 🇲🇽 MX 18 - xiaobo
-  - 🇲🇽 MX 19 - xiaobo
-  - 🇲🇽 MX 20 - xiaobo
 rules:
 - MATCH,PROXIES
