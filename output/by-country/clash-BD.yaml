@@ -17,16 +17,27 @@ proxies:
   servername: ''
 - name: 🇧🇩 BD 02 - xiaobo
   type: vmess
-  server: 155.117.215.15
-  port: 11371
+  server: 155.117.215.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇧🇩 BD 03 - xiaobo
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 04 - xiaobo
   type: vmess
   server: 155.117.215.17
   port: 1270
@@ -36,14 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 155.117.215.17
-- name: 🇧🇩 BD 04 - xiaobo
-  type: ss
-  server: 155.117.215.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+  servername: ''
 - name: 🇧🇩 BD 05 - xiaobo
   type: vmess
   server: 155.117.215.15
@@ -57,27 +61,16 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇧🇩 BD 06 - xiaobo
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.215.15
 - name: 🇧🇩 BD 07 - xiaobo
-  type: vmess
-  server: 155.117.215.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 08 - xiaobo
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -88,9 +81,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇩 BD 09 - xiaobo
+- name: 🇧🇩 BD 08 - xiaobo
   type: vmess
-  server: 155.117.215.8
+  server: 155.117.215.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -99,6 +92,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇧🇩 BD 09 - xiaobo
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇩 BD 10 - xiaobo
   type: vmess
   server: 155.117.215.17
@@ -111,31 +111,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇩 BD 11 - xiaobo
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 12 - xiaobo
-  type: vmess
-  server: 155.117.215.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 155.117.215.15
-- name: 🇧🇩 BD 13 - xiaobo
-  type: ss
-  server: 155.117.215.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇩 BD 14 - xiaobo
   type: vmess
   server: 155.117.215.15
   port: 11371
@@ -146,7 +121,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇩 BD 15 - xiaobo
+- name: 🇧🇩 BD 12 - xiaobo
+  type: vmess
+  server: 155.117.215.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇩 BD 13 - xiaobo
+  type: ss
+  server: 155.117.215.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇩 BD 14 - xiaobo
   type: vmess
   server: 155.117.215.17
   port: 1270
@@ -156,40 +149,25 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 155.117.215.17
+- name: 🇧🇩 BD 15 - xiaobo
+  type: ss
+  server: 155.117.215.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇧🇩 BD 16 - xiaobo
   type: vmess
-  server: 155.117.215.8
-  port: 1270
+  server: 155.117.215.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 17 - xiaobo
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇩 BD 18 - xiaobo
-  type: vmess
-  server: 155.117.215.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -211,8 +189,6 @@ proxy-groups:
   - 🇧🇩 BD 14 - xiaobo
   - 🇧🇩 BD 15 - xiaobo
   - 🇧🇩 BD 16 - xiaobo
-  - 🇧🇩 BD 17 - xiaobo
-  - 🇧🇩 BD 18 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -234,7 +210,5 @@ proxy-groups:
   - 🇧🇩 BD 14 - xiaobo
   - 🇧🇩 BD 15 - xiaobo
   - 🇧🇩 BD 16 - xiaobo
-  - 🇧🇩 BD 17 - xiaobo
-  - 🇧🇩 BD 18 - xiaobo
 rules:
 - MATCH,PROXIES

@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇧🇬 BG 01 - xiaobo
   type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇬 BG 02 - xiaobo
+  type: vmess
   server: 82.22.99.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,47 +26,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 82.22.99.17
-- name: 🇧🇬 BG 02 - xiaobo
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
 - name: 🇧🇬 BG 03 - xiaobo
-  type: vmess
-  server: 82.22.99.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇬 BG 04 - xiaobo
   type: ss
   server: 82.22.99.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇬 BG 05 - xiaobo
-  type: vmess
-  server: 82.22.99.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.22.99.15
-- name: 🇧🇬 BG 06 - xiaobo
+- name: 🇧🇬 BG 04 - xiaobo
   type: vmess
   server: 82.22.99.6
   port: 11371
@@ -66,7 +44,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇬 BG 05 - xiaobo
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇬 BG 06 - xiaobo
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.22.99.15
 - name: 🇧🇬 BG 07 - xiaobo
+  type: vmess
+  server: 82.22.99.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇬 BG 08 - xiaobo
   type: vmess
   server: 82.22.99.15
   port: 11371
@@ -89,6 +100,7 @@ proxy-groups:
   - 🇧🇬 BG 05 - xiaobo
   - 🇧🇬 BG 06 - xiaobo
   - 🇧🇬 BG 07 - xiaobo
+  - 🇧🇬 BG 08 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -101,5 +113,6 @@ proxy-groups:
   - 🇧🇬 BG 05 - xiaobo
   - 🇧🇬 BG 06 - xiaobo
   - 🇧🇬 BG 07 - xiaobo
+  - 🇧🇬 BG 08 - xiaobo
 rules:
 - MATCH,PROXIES
