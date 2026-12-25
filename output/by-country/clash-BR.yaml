@@ -5,6 +5,126 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - xiaobo
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 02 - xiaobo
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 03 - xiaobo
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 04 - xiaobo
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 05 - xiaobo
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.62
+- name: 🇧🇷 BR 06 - xiaobo
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 07 - xiaobo
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 08 - xiaobo
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.42
+- name: 🇧🇷 BR 09 - xiaobo
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 10 - xiaobo
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 11 - xiaobo
+  type: vmess
+  server: 151.244.213.51
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.51
+- name: 🇧🇷 BR 12 - xiaobo
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 13 - xiaobo
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -15,23 +135,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 02 - xiaobo
-  type: ss
-  server: 103.14.27.185
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 03 - xiaobo
-  type: ss
-  server: 103.14.27.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 04 - xiaobo
+- name: 🇧🇷 BR 14 - xiaobo
   type: ss
   server: 103.14.27.77
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 15 - xiaobo
+  type: ss
+  server: 103.14.27.239
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -45,6 +158,17 @@ proxy-groups:
   - 🇧🇷 BR 02 - xiaobo
   - 🇧🇷 BR 03 - xiaobo
   - 🇧🇷 BR 04 - xiaobo
+  - 🇧🇷 BR 05 - xiaobo
+  - 🇧🇷 BR 06 - xiaobo
+  - 🇧🇷 BR 07 - xiaobo
+  - 🇧🇷 BR 08 - xiaobo
+  - 🇧🇷 BR 09 - xiaobo
+  - 🇧🇷 BR 10 - xiaobo
+  - 🇧🇷 BR 11 - xiaobo
+  - 🇧🇷 BR 12 - xiaobo
+  - 🇧🇷 BR 13 - xiaobo
+  - 🇧🇷 BR 14 - xiaobo
+  - 🇧🇷 BR 15 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -54,5 +178,16 @@ proxy-groups:
   - 🇧🇷 BR 02 - xiaobo
   - 🇧🇷 BR 03 - xiaobo
   - 🇧🇷 BR 04 - xiaobo
+  - 🇧🇷 BR 05 - xiaobo
+  - 🇧🇷 BR 06 - xiaobo
+  - 🇧🇷 BR 07 - xiaobo
+  - 🇧🇷 BR 08 - xiaobo
+  - 🇧🇷 BR 09 - xiaobo
+  - 🇧🇷 BR 10 - xiaobo
+  - 🇧🇷 BR 11 - xiaobo
+  - 🇧🇷 BR 12 - xiaobo
+  - 🇧🇷 BR 13 - xiaobo
+  - 🇧🇷 BR 14 - xiaobo
+  - 🇧🇷 BR 15 - xiaobo
 rules:
 - MATCH,PROXIES
