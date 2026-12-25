@@ -5,6 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 (Canada) 01 - xiaobo
+  type: ss
+  server: 178.93.212.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 02 - xiaobo
+  type: vmess
+  server: 178.93.212.150
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 03 - xiaobo
+  type: vmess
+  server: 178.93.212.170
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 04 - xiaobo
+  type: vmess
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 05 - xiaobo
   type: vless
   server: aws12-4383.ir-learn.com
   port: 443
@@ -18,549 +58,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
     headers:
       Host: aws12-4383.ir-learn.com
-- name: 🇨🇦 加拿大 (Canada) 02 - xiaobo
-  type: ss
-  server: 178.93.212.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 03 - xiaobo
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 04 - xiaobo
-  type: ss
-  server: 158.173.16.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 05 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: 🇨🇦 加拿大 (Canada) 06 - xiaobo
-  type: vmess
-  server: 178.93.212.87
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 07 - xiaobo
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 08 - xiaobo
-  type: ss
-  server: 51.79.49.116
-  port: 8882
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 09 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 10 - xiaobo
-  type: ss
-  server: 178.93.212.171
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 11 - xiaobo
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 12 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 13 - xiaobo
-  type: vless
-  server: 3.97.54.16
-  port: 443
-  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws21-d83b.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
-    headers:
-      Host: 3.97.54.16
-- name: 🇨🇦 加拿大 (Canada) 14 - xiaobo
-  type: vless
-  server: 16.54.198.13
-  port: 443
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws48-a255.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
-    headers:
-      Host: 16.54.198.13
-- name: 🇨🇦 加拿大 (Canada) 15 - xiaobo
-  type: ss
-  server: 178.93.212.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 16 - xiaobo
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 17 - xiaobo
-  type: vmess
-  server: 178.93.212.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 18 - xiaobo
-  type: vless
-  server: aws30-0e86.ir-learn.com
-  port: 443
-  uuid: e1332474-ccd2-4d25-a847-a9f5a8ee9b15
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws30-0e86.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62
-    headers:
-      Host: aws30-0e86.ir-learn.com
-- name: 🇨🇦 加拿大 (Canada) 19 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 20 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 21 - xiaobo
-  type: ss
-  server: 178.93.212.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 22 - xiaobo
-  type: vmess
-  server: 178.93.212.213
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 23 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 24 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 25 - xiaobo
-  type: vless
-  server: 16.54.172.77
-  port: 443
-  uuid: e1332474-ccd2-4d25-a847-a9f5a8ee9b15
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws30-0e86.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62
-    headers:
-      Host: 16.54.172.77
-- name: 🇨🇦 加拿大 (Canada) 26 - xiaobo
-  type: ss
-  server: 178.93.212.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 27 - xiaobo
-  type: vless
-  server: 3.97.54.16
-  port: 443
-  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws21-d83b.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
-    headers:
-      Host: 3.97.54.16
-- name: 🇨🇦 加拿大 (Canada) 28 - xiaobo
-  type: vmess
-  server: 178.93.212.170
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 29 - xiaobo
-  type: vmess
-  server: 178.93.212.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 30 - xiaobo
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 31 - xiaobo
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 32 - xiaobo
-  type: vmess
-  server: 178.93.212.188
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 33 - xiaobo
-  type: ss
-  server: 178.93.212.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 34 - xiaobo
-  type: ss
-  server: 178.93.212.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 35 - xiaobo
-  type: ss
-  server: 178.93.212.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 36 - xiaobo
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 37 - xiaobo
-  type: ss
-  server: 178.93.212.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 38 - xiaobo
-  type: ss
-  server: 178.93.212.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 39 - xiaobo
-  type: vless
-  server: 15.175.80.35
-  port: 443
-  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws75-bc96.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
-    headers:
-      Host: 15.175.80.35
-- name: 🇨🇦 加拿大 (Canada) 40 - xiaobo
-  type: vmess
-  server: 178.93.212.186
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 41 - xiaobo
-  type: vmess
-  server: 178.93.212.143
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 42 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 43 - xiaobo
-  type: vmess
-  server: 178.93.212.197
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 44 - xiaobo
-  type: vmess
-  server: 134.195.196.211
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 45 - xiaobo
-  type: vless
-  server: aws48-a255.ir-learn.com
-  port: 443
-  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws48-a255.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
-    headers:
-      Host: aws48-a255.ir-learn.com
-- name: 🇨🇦 加拿大 (Canada) 46 - xiaobo
-  type: ss
-  server: 178.93.212.198
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 47 - xiaobo
-  type: vmess
-  server: 178.93.212.195
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇨🇦 加拿大 (Canada) 48 - xiaobo
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 49 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 50 - xiaobo
-  type: ss
-  server: 51.79.85.185
-  port: 8118
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 51 - xiaobo
-  type: vmess
-  server: 178.93.212.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 52 - xiaobo
-  type: vless
-  server: 15.175.80.35
-  port: 443
-  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws75-bc96.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
-    headers:
-      Host: 15.175.80.35
-- name: 🇨🇦 加拿大 (Canada) 53 - xiaobo
-  type: vmess
-  server: 178.93.212.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 54 - xiaobo
-  type: ss
-  server: 51.222.12.127
-  port: 445
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 55 - xiaobo
-  type: vmess
-  server: 178.93.212.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 56 - xiaobo
-  type: ss
-  server: 178.93.212.117
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇦 加拿大 (Canada) 57 - xiaobo
   type: vless
   server: 155.138.156.13
   port: 8443
@@ -574,10 +72,66 @@ proxies:
     path: /
     headers:
       Host: lfk45ky1.zibayeman.com
-- name: 🇨🇦 加拿大 (Canada) 58 - xiaobo
+- name: 🇨🇦 加拿大 (Canada) 07 - xiaobo
   type: vmess
-  server: 178.93.212.231
-  port: 11371
+  server: 178.93.212.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 08 - xiaobo
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 09 - xiaobo
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 10 - xiaobo
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 11 - xiaobo
+  type: vless
+  server: 15.175.80.35
+  port: 443
+  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws75-bc96.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
+    headers:
+      Host: 15.175.80.35
+- name: 🇨🇦 加拿大 (Canada) 12 - xiaobo
+  type: ss
+  server: 178.93.212.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 13 - xiaobo
+  type: vmess
+  server: 178.93.212.44
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -585,7 +139,154 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 59 - xiaobo
+- name: 🇨🇦 加拿大 (Canada) 14 - xiaobo
+  type: vmess
+  server: 178.93.212.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.33
+- name: 🇨🇦 加拿大 (Canada) 15 - xiaobo
+  type: vmess
+  server: 178.93.212.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 16 - xiaobo
+  type: vless
+  server: 15.175.80.35
+  port: 443
+  uuid: 7ef2cdb8-c2c2-48d3-aa4a-614eb0b02d72
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws75-bc96.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=foex3y6v75h90k6t2m7swvtgs29gu2ujk7vyr18sj26qj3oyx1vb8qyx58bw9yu6
+    headers:
+      Host: 15.175.80.35
+- name: 🇨🇦 加拿大 (Canada) 17 - xiaobo
+  type: ss
+  server: 178.93.212.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 18 - xiaobo
+  type: vless
+  server: 3.97.54.16
+  port: 443
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws21-d83b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+    headers:
+      Host: 3.97.54.16
+- name: 🇨🇦 加拿大 (Canada) 19 - xiaobo
+  type: vmess
+  server: 178.93.212.179
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 178.93.212.179
+- name: 🇨🇦 加拿大 (Canada) 20 - xiaobo
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 21 - xiaobo
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 22 - xiaobo
+  type: vless
+  server: 16.54.172.77
+  port: 443
+  uuid: e1332474-ccd2-4d25-a847-a9f5a8ee9b15
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws30-0e86.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=0vfolshpw45gh4kzp3y6ptrtvy6bbc8lpt7u1ougrib4t6iu7psrl2qv5kmvfa62
+    headers:
+      Host: 16.54.172.77
+- name: 🇨🇦 加拿大 (Canada) 23 - xiaobo
+  type: vless
+  server: 3.97.54.16
+  port: 443
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws21-d83b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+    headers:
+      Host: 3.97.54.16
+- name: 🇨🇦 加拿大 (Canada) 24 - xiaobo
+  type: ss
+  server: 178.93.212.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 25 - xiaobo
+  type: vless
+  server: 3.96.230.43
+  port: 443
+  uuid: 01a020fd-22a3-4684-9022-3df41b6b17ef
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws93-89e0.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc
+    headers:
+      Host: 3.96.230.43
+- name: 🇨🇦 加拿大 (Canada) 26 - xiaobo
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 27 - xiaobo
   type: vmess
   server: 178.93.212.195
   port: 11371
@@ -595,8 +296,160 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
+  servername: None
+- name: 🇨🇦 加拿大 (Canada) 28 - xiaobo
+  type: ss
+  server: 51.79.49.116
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 29 - xiaobo
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 30 - xiaobo
+  type: vmess
+  server: 178.93.212.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇨🇦 加拿大 (Canada) 31 - xiaobo
+  type: ss
+  server: 178.93.212.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 32 - xiaobo
+  type: vless
+  server: 3.97.54.16
+  port: 443
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws21-d83b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+    headers:
+      Host: 3.97.54.16
+- name: 🇨🇦 加拿大 (Canada) 33 - xiaobo
+  type: vless
+  server: 3.97.54.16
+  port: 443
+  uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws21-d83b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+    headers:
+      Host: 3.97.54.16
+- name: 🇨🇦 加拿大 (Canada) 34 - xiaobo
+  type: vmess
+  server: 178.93.212.186
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇨🇦 加拿大 (Canada) 60 - xiaobo
+- name: 🇨🇦 加拿大 (Canada) 35 - xiaobo
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 36 - xiaobo
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 37 - xiaobo
+  type: vless
+  server: aws48-a255.ir-learn.com
+  port: 443
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws48-a255.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+    headers:
+      Host: aws48-a255.ir-learn.com
+- name: 🇨🇦 加拿大 (Canada) 38 - xiaobo
+  type: vmess
+  server: 104.16.231.132
+  port: 443
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: scanned-besides-minute-automation.trycloudflare.com
+  network: ws
+  ws-opts:
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
+    headers:
+      Host: scanned-besides-minute-automation.trycloudflare.com
+- name: 🇨🇦 加拿大 (Canada) 39 - xiaobo
+  type: ss
+  server: 51.222.12.127
+  port: 445
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 40 - xiaobo
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 41 - xiaobo
+  type: vmess
+  server: 178.93.212.87
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇨🇦 加拿大 (Canada) 42 - xiaobo
   type: vless
   server: 16.52.223.57
   port: 443
@@ -610,24 +463,73 @@ proxies:
     path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
     headers:
       Host: 16.52.223.57
-- name: 🇨🇦 加拿大 (Canada) 61 - xiaobo
+- name: 🇨🇦 加拿大 (Canada) 43 - xiaobo
+  type: ss
+  server: 178.93.212.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 44 - xiaobo
+  type: ss
+  server: 178.93.212.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 45 - xiaobo
+  type: ss
+  server: 178.93.212.198
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 46 - xiaobo
   type: vless
-  server: lfk45ky1.zibayeman.com
-  port: 8443
-  uuid: 75689fde-9424-4005-aece-5718bb202b8a
+  server: 16.52.223.57
+  port: 443
+  uuid: 117a1ac9-67ed-4857-afe0-b71e36df2e1c
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lfk45ky1.zibayeman.com
+  servername: aws12-4383.ir-learn.com
   network: ws
   ws-opts:
-    path: /
+    path: /Cpanel/Api/Logs/key=sw7wa5hd23h6tpdg5zyyjhz29te2p1kubcufs7bati9w26sxmad21onibouzqu39
     headers:
-      Host: lfk45ky1.zibayeman.com
-- name: 🇨🇦 加拿大 (Canada) 62 - xiaobo
+      Host: 16.52.223.57
+- name: 🇨🇦 加拿大 (Canada) 47 - xiaobo
+  type: vless
+  server: aws48-a255.ir-learn.com
+  port: 443
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws48-a255.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+    headers:
+      Host: aws48-a255.ir-learn.com
+- name: 🇨🇦 加拿大 (Canada) 48 - xiaobo
+  type: vless
+  server: 16.54.198.13
+  port: 443
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws48-a255.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+    headers:
+      Host: 16.54.198.13
+- name: 🇨🇦 加拿大 (Canada) 49 - xiaobo
   type: vmess
-  server: 178.93.212.150
-  port: 11371
+  server: 178.93.212.188
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -635,14 +537,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇨🇦 加拿大 (Canada) 63 - xiaobo
-  type: ss
-  server: 178.93.212.126
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇨🇦 加拿大 (Canada) 50 - xiaobo
+  type: vless
+  server: 16.54.198.13
+  port: 443
+  uuid: 96ef3729-5154-4be4-a050-92e7f1d7088e
   udp: true
-- name: 🇨🇦 加拿大 (Canada) 64 - xiaobo
+  tls: true
+  skip-cert-verify: true
+  servername: aws48-a255.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=r8324wmvfdr2r5jzl5sd0dhxwu19h6dlpdw3xztiay6crnxjsblm2wo6bhhryulu
+    headers:
+      Host: 16.54.198.13
+- name: 🇨🇦 加拿大 (Canada) 51 - xiaobo
   type: vmess
   server: 134.195.196.211
   port: 18000
@@ -652,39 +561,21 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 65 - xiaobo
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 52 - xiaobo
+  type: ss
+  server: 178.93.212.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 66 - xiaobo
-  type: vmess
-  server: 23.162.200.198
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+- name: 🇨🇦 加拿大 (Canada) 53 - xiaobo
+  type: ss
+  server: 178.93.212.117
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 67 - xiaobo
-  type: vmess
-  server: 178.93.212.206
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇨🇦 加拿大 (Canada) 68 - xiaobo
+- name: 🇨🇦 加拿大 (Canada) 54 - xiaobo
   type: vmess
   server: 23.162.200.198
   port: 18000
@@ -694,17 +585,44 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇨🇦 加拿大 (Canada) 69 - xiaobo
+- name: 🇨🇦 加拿大 (Canada) 55 - xiaobo
   type: vmess
-  server: 178.93.212.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇨🇦 加拿大 (Canada) 56 - xiaobo
+  type: ss
+  server: 158.173.16.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇦 加拿大 (Canada) 57 - xiaobo
+  type: vless
+  server: 3.96.230.43
+  port: 443
+  uuid: 01a020fd-22a3-4684-9022-3df41b6b17ef
+  udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: aws93-89e0.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=tb3icqwbp0sb5edcfc6u6ggbsvq4hlzpfearwptb5u5gzjkzkvtc2qqd9ymsnftc
+    headers:
+      Host: 3.96.230.43
+- name: 🇨🇦 加拿大 (Canada) 58 - xiaobo
+  type: ss
+  server: 178.93.212.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -768,17 +686,6 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 56 - xiaobo
   - 🇨🇦 加拿大 (Canada) 57 - xiaobo
   - 🇨🇦 加拿大 (Canada) 58 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 59 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 60 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 61 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 62 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 63 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 64 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 65 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 66 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 67 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 68 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 69 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -842,16 +749,5 @@ proxy-groups:
   - 🇨🇦 加拿大 (Canada) 56 - xiaobo
   - 🇨🇦 加拿大 (Canada) 57 - xiaobo
   - 🇨🇦 加拿大 (Canada) 58 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 59 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 60 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 61 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 62 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 63 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 64 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 65 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 66 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 67 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 68 - xiaobo
-  - 🇨🇦 加拿大 (Canada) 69 - xiaobo
 rules:
 - MATCH,PROXIES
