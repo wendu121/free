@@ -5,23 +5,9 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇭 KH 01 - xiaobo
-  type: ss
-  server: 164.37.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 02 - xiaobo
-  type: ss
-  server: 164.37.216.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 03 - xiaobo
   type: vmess
-  server: 164.37.216.15
-  port: 11371
+  server: 164.37.216.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -29,9 +15,23 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇰🇭 KH 02 - xiaobo
+  type: ss
+  server: 164.37.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇭 KH 03 - xiaobo
+  type: ss
+  server: 164.37.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇰🇭 KH 04 - xiaobo
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -42,8 +42,8 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 05 - xiaobo
   type: vmess
-  server: 164.37.216.17
-  port: 1270
+  server: 164.37.216.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -53,8 +53,8 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 06 - xiaobo
   type: vmess
-  server: 164.37.216.15
-  port: 11371
+  server: 164.37.216.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -64,8 +64,8 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 07 - xiaobo
   type: vmess
-  server: 164.37.216.15
-  port: 11371
+  server: 164.37.216.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
