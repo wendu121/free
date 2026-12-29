@@ -14,11 +14,11 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaobo
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -27,39 +27,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaobo
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaobo
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaobo
-  type: vmess
-  server: 136.176.200.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaobo
   type: vmess
   server: 136.176.200.17
   port: 1270
@@ -70,6 +37,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaobo
+  type: vmess
+  server: 136.176.200.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaobo
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaobo
+  type: vmess
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - xiaobo
   type: vmess
   server: 136.176.200.17
@@ -83,8 +83,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaobo
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -102,8 +102,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - xiaobo
+  type: vmess
+  server: 136.176.200.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇹🇼 中国台湾 (Taiwan) 11 - xiaobo
   type: vmess
   server: 136.176.200.15
   port: 11371
@@ -114,21 +125,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇼 中国台湾 (Taiwan) 11 - xiaobo
-  type: vmess
-  server: 136.176.200.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - xiaobo
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
