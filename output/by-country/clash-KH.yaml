@@ -17,7 +17,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 02 - xiaobo
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 03 - xiaobo
   type: vmess
-  server: 164.37.216.15
-  port: 11371
+  server: 164.37.216.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -39,7 +39,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 04 - xiaobo
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 164.37.216.17
+  servername: ''
 - name: 🇰🇭 KH 06 - xiaobo
   type: vmess
   server: 164.37.216.17
@@ -79,7 +79,7 @@ proxies:
   udp: true
 - name: 🇰🇭 KH 08 - xiaobo
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -89,28 +89,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 09 - xiaobo
-  type: vmess
-  server: 164.37.216.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇭 KH 10 - xiaobo
-  type: vmess
-  server: 164.37.216.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇰🇭 KH 11 - xiaobo
   type: ss
   server: 164.37.216.9
   port: 19999
@@ -131,8 +109,6 @@ proxy-groups:
   - 🇰🇭 KH 07 - xiaobo
   - 🇰🇭 KH 08 - xiaobo
   - 🇰🇭 KH 09 - xiaobo
-  - 🇰🇭 KH 10 - xiaobo
-  - 🇰🇭 KH 11 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -147,7 +123,5 @@ proxy-groups:
   - 🇰🇭 KH 07 - xiaobo
   - 🇰🇭 KH 08 - xiaobo
   - 🇰🇭 KH 09 - xiaobo
-  - 🇰🇭 KH 10 - xiaobo
-  - 🇰🇭 KH 11 - xiaobo
 rules:
 - MATCH,PROXIES
