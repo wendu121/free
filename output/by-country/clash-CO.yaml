@@ -36,7 +36,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 78.105.114.8
+  servername: None
 - name: 🇨🇴 CO 04 - xiaobo
   type: ss
   server: 78.105.114.18
