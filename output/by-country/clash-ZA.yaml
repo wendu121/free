@@ -6,6 +6,35 @@ log-level: info
 proxies:
 - name: 🇿🇦 ZA 01 - xiaobo
   type: vmess
+  server: 217.217.207.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 217.217.207.8
+- name: 🇿🇦 ZA 02 - xiaobo
+  type: vmess
+  server: 217.217.207.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇿🇦 ZA 03 - xiaobo
+  type: ss
+  server: 4.221.64.204
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: hUkuHKtNk4EGWFfU
+  udp: true
+- name: 🇿🇦 ZA 04 - xiaobo
+  type: vmess
   server: 217.217.207.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,14 +44,25 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.17
-- name: 🇿🇦 ZA 02 - xiaobo
+- name: 🇿🇦 ZA 05 - xiaobo
   type: ss
   server: 102.37.156.224
   port: 443
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
   udp: true
-- name: 🇿🇦 ZA 03 - xiaobo
+- name: 🇿🇦 ZA 06 - xiaobo
+  type: vmess
+  server: 217.217.207.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇿🇦 ZA 07 - xiaobo
   type: vmess
   server: 217.217.207.15
   port: 11371
@@ -33,16 +73,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 217.217.207.15
-- name: 🇿🇦 ZA 04 - xiaobo
-  type: ss
-  server: 4.221.64.204
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: hUkuHKtNk4EGWFfU
-  udp: true
-- name: 🇿🇦 ZA 05 - xiaobo
+- name: 🇿🇦 ZA 08 - xiaobo
   type: vmess
-  server: 217.217.207.8
+  server: 217.217.207.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -50,7 +83,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 217.217.207.8
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +94,9 @@ proxy-groups:
   - 🇿🇦 ZA 03 - xiaobo
   - 🇿🇦 ZA 04 - xiaobo
   - 🇿🇦 ZA 05 - xiaobo
+  - 🇿🇦 ZA 06 - xiaobo
+  - 🇿🇦 ZA 07 - xiaobo
+  - 🇿🇦 ZA 08 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -71,5 +107,8 @@ proxy-groups:
   - 🇿🇦 ZA 03 - xiaobo
   - 🇿🇦 ZA 04 - xiaobo
   - 🇿🇦 ZA 05 - xiaobo
+  - 🇿🇦 ZA 06 - xiaobo
+  - 🇿🇦 ZA 07 - xiaobo
+  - 🇿🇦 ZA 08 - xiaobo
 rules:
 - MATCH,PROXIES

@@ -6,15 +6,15 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - xiaobo
   type: vmess
-  server: 87.83.235.17
-  port: 1270
+  server: 87.83.235.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.17
+  servername: None
 - name: 🇪🇬 EG 02 - xiaobo
   type: vmess
   server: 87.83.235.8
@@ -44,6 +44,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇪🇬 EG 05 - xiaobo
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇪🇬 EG 06 - xiaobo
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 87.83.235.17
+- name: 🇪🇬 EG 07 - xiaobo
+  type: vmess
+  server: 87.83.235.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +86,9 @@ proxy-groups:
   - 🇪🇬 EG 02 - xiaobo
   - 🇪🇬 EG 03 - xiaobo
   - 🇪🇬 EG 04 - xiaobo
+  - 🇪🇬 EG 05 - xiaobo
+  - 🇪🇬 EG 06 - xiaobo
+  - 🇪🇬 EG 07 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -62,5 +98,8 @@ proxy-groups:
   - 🇪🇬 EG 02 - xiaobo
   - 🇪🇬 EG 03 - xiaobo
   - 🇪🇬 EG 04 - xiaobo
+  - 🇪🇬 EG 05 - xiaobo
+  - 🇪🇬 EG 06 - xiaobo
+  - 🇪🇬 EG 07 - xiaobo
 rules:
 - MATCH,PROXIES
