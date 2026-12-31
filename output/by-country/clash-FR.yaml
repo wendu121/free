@@ -6,29 +6,22 @@ log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - xiaobo
   type: ss
-  server: 57.128.126.34
+  server: 172.99.189.142
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 02 - xiaobo
   type: ss
-  server: 79.127.169.139
+  server: 46.105.222.156
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 03 - xiaobo
-  type: ss
-  server: 172.99.189.181
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 04 - xiaobo
   type: vmess
-  server: 23.162.152.28
-  port: 1270
+  server: 23.162.152.123
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,9 +29,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇷 法国 (France) 04 - xiaobo
+  type: ss
+  server: 46.105.222.157
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇷 法国 (France) 05 - xiaobo
   type: vmess
-  server: 172.99.189.21
+  server: 167.17.64.193
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -48,19 +48,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇷 法国 (France) 06 - xiaobo
-  type: vmess
-  server: 172.99.189.174
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 38.109.228.149
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇫🇷 法国 (France) 07 - xiaobo
   type: vmess
-  server: 23.162.152.126
+  server: 172.99.189.133
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,6 +66,41 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇷 法国 (France) 08 - xiaobo
+  type: ss
+  server: 167.17.64.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 09 - xiaobo
+  type: ss
+  server: 172.99.189.212
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 10 - xiaobo
+  type: vless
+  server: 15.224.250.59
+  port: 443
+  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws96-2b5b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
+    headers:
+      Host: 15.224.250.59
+- name: 🇫🇷 法国 (France) 11 - xiaobo
+  type: ss
+  server: 38.109.228.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 12 - xiaobo
   type: vmess
   server: 178.92.58.44
   port: 1270
@@ -80,18 +111,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 09 - xiaobo
-  type: vmess
-  server: 91.134.35.106
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 (France) 13 - xiaobo
+  type: ss
+  server: 167.17.64.253
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 10 - xiaobo
+- name: 🇫🇷 法国 (France) 14 - xiaobo
+  type: ss
+  server: 172.99.189.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 15 - xiaobo
+  type: ss
+  server: 167.17.64.3
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 16 - xiaobo
   type: vmess
   server: 38.109.228.67
   port: 11371
@@ -102,114 +143,14 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 11 - xiaobo
-  type: vless
-  server: 15.224.250.59
-  port: 443
-  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws96-2b5b.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
-    headers:
-      Host: 15.224.250.59
-- name: 🇫🇷 法国 (France) 12 - xiaobo
-  type: ss
-  server: 38.109.228.177
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 13 - xiaobo
-  type: ss
-  server: 23.162.152.214
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 14 - xiaobo
-  type: ss
-  server: 38.109.228.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 15 - xiaobo
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 46.105.222.157
-- name: 🇫🇷 法国 (France) 16 - xiaobo
-  type: ss
-  server: 38.109.228.162
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇫🇷 法国 (France) 17 - xiaobo
   type: ss
-  server: 172.99.189.146
+  server: 167.17.64.132
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 18 - xiaobo
-  type: vmess
-  server: 167.17.64.54
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇫🇷 法国 (France) 19 - xiaobo
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 20 - xiaobo
-  type: ss
-  server: 46.105.222.153
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 21 - xiaobo
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 22 - xiaobo
-  type: vmess
-  server: 172.99.189.214
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 23 - xiaobo
   type: vmess
   server: 23.162.152.123
   port: 1270
@@ -220,20 +161,37 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 24 - xiaobo
-  type: vmess
-  server: 178.92.58.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 (France) 19 - xiaobo
+  type: ss
+  server: 172.99.189.190
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.92.58.33
-- name: 🇫🇷 法国 (France) 25 - xiaobo
-  type: vmess
+- name: 🇫🇷 法国 (France) 20 - xiaobo
+  type: ss
   server: 23.162.152.214
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 21 - xiaobo
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 22 - xiaobo
+  type: ss
+  server: 46.105.222.156
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 23 - xiaobo
+  type: vmess
+  server: 172.99.189.113
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -242,29 +200,41 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇷 法国 (France) 24 - xiaobo
+  type: vmess
+  server: 23.162.152.126
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 25 - xiaobo
+  type: ss
+  server: 46.105.222.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇷 法国 (France) 26 - xiaobo
   type: ss
-  server: 172.99.189.71
+  server: 38.109.228.210
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 27 - xiaobo
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  type: ss
+  server: 178.92.58.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
 - name: 🇫🇷 法国 (France) 28 - xiaobo
   type: vmess
-  server: 38.109.228.223
+  server: 172.99.189.174
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -275,14 +245,21 @@ proxies:
   servername: ''
 - name: 🇫🇷 法国 (France) 29 - xiaobo
   type: ss
-  server: 167.17.64.3
+  server: 167.17.64.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 30 - xiaobo
+  type: ss
+  server: 172.99.189.146
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 31 - xiaobo
   type: vmess
-  server: 172.99.189.21
+  server: 38.109.228.223
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -291,31 +268,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 31 - xiaobo
-  type: ss
-  server: 38.109.228.202
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇫🇷 法国 (France) 32 - xiaobo
-  type: ss
-  server: 38.109.228.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 167.17.64.54
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇫🇷 法国 (France) 33 - xiaobo
   type: ss
-  server: 167.17.64.18
+  server: 172.99.189.37
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 34 - xiaobo
   type: vmess
-  server: 38.109.228.21
-  port: 1270
+  server: 178.92.58.24
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -325,136 +299,12 @@ proxies:
   servername: ''
 - name: 🇫🇷 法国 (France) 35 - xiaobo
   type: ss
-  server: 38.109.228.53
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 36 - xiaobo
-  type: ss
-  server: 172.99.189.248
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 37 - xiaobo
-  type: vmess
-  server: 172.99.189.226
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 38 - xiaobo
-  type: ss
-  server: 46.105.222.156
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 39 - xiaobo
-  type: ss
-  server: 178.92.58.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 40 - xiaobo
-  type: ss
-  server: 172.99.189.64
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 41 - xiaobo
-  type: ss
-  server: 167.17.64.87
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 42 - xiaobo
-  type: ss
-  server: 178.92.58.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 43 - xiaobo
-  type: vmess
-  server: 91.134.35.106
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 44 - xiaobo
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 45 - xiaobo
-  type: ss
-  server: 91.134.35.71
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 46 - xiaobo
-  type: ss
-  server: 46.105.222.157
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 47 - xiaobo
-  type: ss
-  server: 46.105.222.154
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 48 - xiaobo
-  type: ss
-  server: 46.105.222.156
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 49 - xiaobo
-  type: ss
-  server: 38.109.228.223
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 50 - xiaobo
-  type: ss
   server: 54.36.209.221
   port: 22
   cipher: chacha20-ietf-poly1305
   password: rvwD6ST56X0IqCVxinkkz7
   udp: true
-- name: 🇫🇷 法国 (France) 51 - xiaobo
-  type: vmess
-  server: 38.109.228.232
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 52 - xiaobo
+- name: 🇫🇷 法国 (France) 36 - xiaobo
   type: vless
   server: 15.224.250.59
   port: 443
@@ -468,14 +318,7 @@ proxies:
     path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
     headers:
       Host: 15.224.250.59
-- name: 🇫🇷 法国 (France) 53 - xiaobo
-  type: ss
-  server: 172.99.189.37
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 54 - xiaobo
+- name: 🇫🇷 法国 (France) 37 - xiaobo
   type: vmess
   server: 46.105.222.153
   port: 1270
@@ -486,7 +329,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 46.105.222.153
-- name: 🇫🇷 法国 (France) 55 - xiaobo
+- name: 🇫🇷 法国 (France) 38 - xiaobo
+  type: vmess
+  server: 172.99.189.63
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 39 - xiaobo
   type: vmess
   server: 162.19.82.57
   port: 1270
@@ -496,67 +350,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 56 - xiaobo
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 57 - xiaobo
+  servername: None
+- name: 🇫🇷 法国 (France) 40 - xiaobo
   type: ss
   server: 79.127.169.139
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 58 - xiaobo
+- name: 🇫🇷 法国 (France) 41 - xiaobo
   type: vmess
-  server: 172.99.189.179
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 59 - xiaobo
-  type: ss
-  server: 167.17.64.253
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 60 - xiaobo
-  type: ss
-  server: 23.162.152.127
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 61 - xiaobo
-  type: vmess
-  server: 167.17.64.251
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 62 - xiaobo
-  type: ss
-  server: 167.17.64.132
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 63 - xiaobo
-  type: vmess
-  server: 178.92.58.26
+  server: 172.99.189.239
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -565,7 +369,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 64 - xiaobo
+- name: 🇫🇷 法国 (France) 42 - xiaobo
   type: vmess
   server: 178.93.91.8
   port: 1270
@@ -576,10 +380,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 65 - xiaobo
+- name: 🇫🇷 法国 (France) 43 - xiaobo
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 44 - xiaobo
+  type: ss
+  server: 167.17.64.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 45 - xiaobo
   type: vmess
-  server: 172.99.189.113
-  port: 1270
+  server: 172.99.189.226
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -587,67 +405,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 66 - xiaobo
-  type: ss
-  server: 23.162.152.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 67 - xiaobo
-  type: ss
-  server: 79.127.134.247
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 68 - xiaobo
-  type: vmess
-  server: 178.92.58.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 (France) 46 - xiaobo
+  type: vless
+  server: 185.126.66.96
+  port: 24450
+  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 69 - xiaobo
-  type: ss
-  server: 38.109.228.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 70 - xiaobo
-  type: ss
-  server: 178.92.58.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 71 - xiaobo
-  type: ss
-  server: 172.99.189.167
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 72 - xiaobo
-  type: ss
-  server: 172.99.189.190
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 73 - xiaobo
-  type: ss
-  server: 38.109.228.210
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 74 - xiaobo
+  servername: 84-38-184-32.sslip.io
+  network: ws
+  ws-opts:
+    path: /region-2
+    headers:
+      Host: 84-38-184-32.sslip.io
+- name: 🇫🇷 法国 (France) 47 - xiaobo
   type: vmess
   server: 38.109.228.102
   port: 1270
@@ -658,16 +430,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 75 - xiaobo
+- name: 🇫🇷 法国 (France) 48 - xiaobo
   type: ss
-  server: 167.17.64.132
+  server: 167.17.64.175
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 76 - xiaobo
+- name: 🇫🇷 法国 (France) 49 - xiaobo
   type: vmess
-  server: 178.92.58.8
+  server: 91.134.35.106
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -675,8 +447,100 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.92.58.8
-- name: 🇫🇷 法国 (France) 77 - xiaobo
+  servername: None
+- name: 🇫🇷 法国 (France) 50 - xiaobo
+  type: ss
+  server: 46.105.222.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 51 - xiaobo
+  type: ss
+  server: 38.109.228.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 52 - xiaobo
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 53 - xiaobo
+  type: vmess
+  server: 38.109.228.21
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 54 - xiaobo
+  type: vmess
+  server: 172.99.189.214
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 55 - xiaobo
+  type: ss
+  server: 172.99.189.179
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 56 - xiaobo
+  type: ss
+  server: 172.99.189.71
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 57 - xiaobo
+  type: vmess
+  server: 23.162.152.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 58 - xiaobo
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 59 - xiaobo
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 162.19.82.57
+- name: 🇫🇷 法国 (France) 60 - xiaobo
   type: vless
   server: 152.228.162.19
   port: 80
@@ -689,7 +553,18 @@ proxies:
     path: /vless/
     headers:
       Host: 152.228.162.19
-- name: 🇫🇷 法国 (France) 78 - xiaobo
+- name: 🇫🇷 法国 (France) 61 - xiaobo
+  type: vmess
+  server: 38.109.228.180
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 62 - xiaobo
   type: vmess
   server: 178.93.91.17
   port: 1270
@@ -700,9 +575,30 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 79 - xiaobo
+- name: 🇫🇷 法国 (France) 63 - xiaobo
+  type: vless
+  server: 15.224.250.59
+  port: 443
+  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws96-2b5b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
+    headers:
+      Host: 15.224.250.59
+- name: 🇫🇷 法国 (France) 64 - xiaobo
+  type: ss
+  server: 38.109.228.53
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 65 - xiaobo
   type: vmess
-  server: 23.162.152.127
+  server: 172.99.189.21
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -711,7 +607,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 80 - xiaobo
+- name: 🇫🇷 法国 (France) 66 - xiaobo
   type: vmess
   server: 46.105.222.156
   port: 1270
@@ -722,14 +618,58 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 46.105.222.156
-- name: 🇫🇷 法国 (France) 81 - xiaobo
+- name: 🇫🇷 法国 (France) 67 - xiaobo
+  type: vmess
+  server: 23.162.152.214
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 68 - xiaobo
+  type: vmess
+  server: 23.162.152.28
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 69 - xiaobo
+  type: vmess
+  server: 178.92.58.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 70 - xiaobo
+  type: vmess
+  server: 167.17.64.251
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 71 - xiaobo
   type: ss
-  server: 178.92.58.54
+  server: 38.109.228.202
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 82 - xiaobo
+- name: 🇫🇷 法国 (France) 72 - xiaobo
   type: vmess
   server: 178.93.91.8
   port: 1270
@@ -740,9 +680,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.93.91.8
-- name: 🇫🇷 法国 (France) 83 - xiaobo
+- name: 🇫🇷 法国 (France) 73 - xiaobo
   type: vmess
-  server: 172.99.189.133
+  server: 91.134.54.237
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -751,24 +691,71 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 84 - xiaobo
+- name: 🇫🇷 法国 (France) 74 - xiaobo
   type: ss
-  server: 167.17.64.137
+  server: 38.109.228.202
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 85 - xiaobo
+- name: 🇫🇷 法国 (France) 75 - xiaobo
+  type: vmess
+  server: 54.37.131.126
+  port: 80
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: 🇫🇷 法国 (France) 76 - xiaobo
+  type: ss
+  server: 172.99.189.248
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 77 - xiaobo
+  type: ss
+  server: 172.99.189.21
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 78 - xiaobo
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.157
+- name: 🇫🇷 法国 (France) 79 - xiaobo
   type: ss
   server: 38.109.228.110
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 86 - xiaobo
+- name: 🇫🇷 法国 (France) 80 - xiaobo
+  type: ss
+  server: 23.162.152.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 81 - xiaobo
   type: vmess
-  server: 167.17.64.193
-  port: 1270
+  server: 172.99.189.179
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -776,6 +763,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇫🇷 法国 (France) 82 - xiaobo
+  type: ss
+  server: 38.109.228.162
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -863,10 +857,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 80 - xiaobo
   - 🇫🇷 法国 (France) 81 - xiaobo
   - 🇫🇷 法国 (France) 82 - xiaobo
-  - 🇫🇷 法国 (France) 83 - xiaobo
-  - 🇫🇷 法国 (France) 84 - xiaobo
-  - 🇫🇷 法国 (France) 85 - xiaobo
-  - 🇫🇷 法国 (France) 86 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -954,9 +944,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 80 - xiaobo
   - 🇫🇷 法国 (France) 81 - xiaobo
   - 🇫🇷 法国 (France) 82 - xiaobo
-  - 🇫🇷 法国 (France) 83 - xiaobo
-  - 🇫🇷 法国 (France) 84 - xiaobo
-  - 🇫🇷 法国 (France) 85 - xiaobo
-  - 🇫🇷 法国 (France) 86 - xiaobo
 rules:
 - MATCH,PROXIES

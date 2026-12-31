@@ -13,50 +13,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: v5p.sabermusic.ir
-- name: 🇮🇷 IR 02 - xiaobo
-  type: vless
-  server: 5.61.28.51
-  port: 443
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v5p.sabermusic.ir
-- name: 🇮🇷 IR 03 - xiaobo
-  type: vless
-  server: 5.61.28.51
-  port: 443
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v5p.sabermusic.ir
-- name: 🇮🇷 IR 04 - xiaobo
-  type: vless
-  server: 5.61.28.51
-  port: 443
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v5p.sabermusic.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇮🇷 IR 01 - xiaobo
-  - 🇮🇷 IR 02 - xiaobo
-  - 🇮🇷 IR 03 - xiaobo
-  - 🇮🇷 IR 04 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🇮🇷 IR 01 - xiaobo
-  - 🇮🇷 IR 02 - xiaobo
-  - 🇮🇷 IR 03 - xiaobo
-  - 🇮🇷 IR 04 - xiaobo
 rules:
 - MATCH,PROXIES
