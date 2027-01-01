@@ -16,20 +16,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇮🇪 IE 02 - xiaobo
-  type: vless
-  server: 63.33.112.153
-  port: 443
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws95-03d6.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-    headers:
-      Host: 63.33.112.153
-- name: 🇮🇪 IE 03 - xiaobo
   type: vmess
   server: 151.245.149.8
   port: 1270
@@ -40,9 +26,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇮🇪 IE 03 - xiaobo
+  type: ss
+  server: 151.245.149.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇪 IE 04 - xiaobo
   type: vless
-  server: 34.255.236.200
+  server: aws23-5f99.ir-learn.com
   port: 443
   uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
@@ -56,18 +49,18 @@ proxies:
       Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 IE 05 - xiaobo
   type: vless
-  server: 63.33.112.153
+  server: 34.255.236.200
   port: 443
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws95-03d6.ir-learn.com
+  servername: aws23-5f99.ir-learn.com
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
-      Host: 63.33.112.153
+      Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 IE 06 - xiaobo
   type: vless
   server: 34.255.236.200
@@ -84,18 +77,18 @@ proxies:
       Host: 34.255.236.200
 - name: 🇮🇪 IE 07 - xiaobo
   type: vless
-  server: 34.255.236.200
+  server: 63.33.112.153
   port: 443
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: aws23-5f99.ir-learn.com
+  servername: aws95-03d6.ir-learn.com
   network: ws
   ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
     headers:
-      Host: 34.255.236.200
+      Host: 63.33.112.153
 - name: 🇮🇪 IE 08 - xiaobo
   type: vless
   server: 34.255.236.200
@@ -112,20 +105,6 @@ proxies:
       Host: aws23-5f99.ir-learn.com
 - name: 🇮🇪 IE 09 - xiaobo
   type: vless
-  server: 63.33.112.153
-  port: 443
-  uuid: 3ef6bee2-dfba-4f2f-8248-885178ac17e4
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws95-03d6.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-    headers:
-      Host: 63.33.112.153
-- name: 🇮🇪 IE 10 - xiaobo
-  type: vless
   server: 34.255.236.200
   port: 443
   uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
@@ -137,28 +116,7 @@ proxies:
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
     headers:
-      Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 IE 11 - xiaobo
-  type: vless
-  server: aws23-5f99.ir-learn.com
-  port: 443
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws23-5f99.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: aws23-5f99.ir-learn.com
-- name: 🇮🇪 IE 12 - xiaobo
-  type: ss
-  server: 151.245.149.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
+      Host: 34.255.236.200
 proxy-groups:
 - name: PROXIES
   type: select
@@ -173,9 +131,6 @@ proxy-groups:
   - 🇮🇪 IE 07 - xiaobo
   - 🇮🇪 IE 08 - xiaobo
   - 🇮🇪 IE 09 - xiaobo
-  - 🇮🇪 IE 10 - xiaobo
-  - 🇮🇪 IE 11 - xiaobo
-  - 🇮🇪 IE 12 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -190,8 +145,5 @@ proxy-groups:
   - 🇮🇪 IE 07 - xiaobo
   - 🇮🇪 IE 08 - xiaobo
   - 🇮🇪 IE 09 - xiaobo
-  - 🇮🇪 IE 10 - xiaobo
-  - 🇮🇪 IE 11 - xiaobo
-  - 🇮🇪 IE 12 - xiaobo
 rules:
 - MATCH,PROXIES

@@ -6,28 +6,6 @@ log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - xiaobo
   type: vmess
-  server: 151.244.213.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.17
-- name: 🇧🇷 BR 02 - xiaobo
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇧🇷 BR 03 - xiaobo
-  type: vmess
   server: 151.244.213.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -37,7 +15,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 04 - xiaobo
+- name: 🇧🇷 BR 02 - xiaobo
   type: vmess
   server: 151.244.213.53
   port: 1270
@@ -48,9 +26,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇧🇷 BR 05 - xiaobo
+- name: 🇧🇷 BR 03 - xiaobo
+  type: vmess
+  server: 151.244.213.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 04 - xiaobo
   type: vmess
   server: 151.245.115.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇧🇷 BR 05 - xiaobo
+  type: vmess
+  server: 151.244.213.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -72,7 +72,7 @@ proxies:
   servername: None
 - name: 🇧🇷 BR 07 - xiaobo
   type: vmess
-  server: 151.244.213.8
+  server: 151.244.213.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -80,19 +80,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 151.244.213.17
 - name: 🇧🇷 BR 08 - xiaobo
-  type: vmess
-  server: 103.88.232.55
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 09 - xiaobo
   type: vmess
   server: 103.14.27.207
   port: 1270
@@ -103,6 +92,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
+- name: 🇧🇷 BR 09 - xiaobo
+  type: vmess
+  server: 103.88.232.55
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇷 BR 10 - xiaobo
   type: ss
   server: 103.14.27.239

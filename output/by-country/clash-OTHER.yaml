@@ -22,48 +22,104 @@ proxies:
       Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - xiaobo
   type: vless
-  server: 188.114.97.3
+  server: 104.21.46.87
   port: 443
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
+  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+  servername: lunex.zonexbest.xyz
   network: ws
   ws-opts:
-    path: /fp=chrome
+    path: /Lunex
     headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+      Host: lunex.zonexbest.xyz
 - name: 🌐 其他地区 (Other) 03 - xiaobo
   type: vless
-  server: 188.114.97.3
-  port: 443
-  uuid: 72f10005-8849-4072-b081-db3258c1350f
+  server: 188.114.99.137
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+  servername: site.check-looks.space
   network: ws
   ws-opts:
-    path: telegram+channel+:+@pandavpntc
+    path: /
     headers:
-      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+      Host: site.check-looks.space
 - name: 🌐 其他地区 (Other) 04 - xiaobo
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 05 - xiaobo
+  type: vless
+  server: 104.21.70.21
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 06 - xiaobo
+  type: vless
+  server: 172.67.247.113
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=512
+    headers:
+      Host: site.check-looks.space
+- name: 🌐 其他地区 (Other) 07 - xiaobo
   type: vmess
-  server: 172.64.155.209
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: 104.17.134.117
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
+  servername: vmess.lbw666.dpdns.org
   network: ws
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws
     headers:
-      Host: v2ray1.dozapp.xyz
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 08 - xiaobo
+  type: vless
+  server: 188.114.97.6
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: site.check-looks.space
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
 proxy-groups:
 - name: PROXIES
   type: select
@@ -73,6 +129,10 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - xiaobo
   - 🌐 其他地区 (Other) 03 - xiaobo
   - 🌐 其他地区 (Other) 04 - xiaobo
+  - 🌐 其他地区 (Other) 05 - xiaobo
+  - 🌐 其他地区 (Other) 06 - xiaobo
+  - 🌐 其他地区 (Other) 07 - xiaobo
+  - 🌐 其他地区 (Other) 08 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -82,5 +142,9 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - xiaobo
   - 🌐 其他地区 (Other) 03 - xiaobo
   - 🌐 其他地区 (Other) 04 - xiaobo
+  - 🌐 其他地区 (Other) 05 - xiaobo
+  - 🌐 其他地区 (Other) 06 - xiaobo
+  - 🌐 其他地区 (Other) 07 - xiaobo
+  - 🌐 其他地区 (Other) 08 - xiaobo
 rules:
 - MATCH,PROXIES
