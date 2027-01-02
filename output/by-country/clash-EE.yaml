@@ -23,6 +23,20 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇪🇪 EE 03 - xiaobo
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
+- name: 🇪🇪 EE 04 - xiaobo
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -33,7 +47,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇪🇪 EE 04 - xiaobo
+- name: 🇪🇪 EE 05 - xiaobo
+  type: vless
+  server: 141.0.187.228
+  port: 2083
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: 141.0.187.228
+- name: 🇪🇪 EE 06 - xiaobo
   type: vless
   server: 141.0.187.228
   port: 2083
@@ -56,6 +84,8 @@ proxy-groups:
   - 🇪🇪 EE 02 - xiaobo
   - 🇪🇪 EE 03 - xiaobo
   - 🇪🇪 EE 04 - xiaobo
+  - 🇪🇪 EE 05 - xiaobo
+  - 🇪🇪 EE 06 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -65,5 +95,7 @@ proxy-groups:
   - 🇪🇪 EE 02 - xiaobo
   - 🇪🇪 EE 03 - xiaobo
   - 🇪🇪 EE 04 - xiaobo
+  - 🇪🇪 EE 05 - xiaobo
+  - 🇪🇪 EE 06 - xiaobo
 rules:
 - MATCH,PROXIES

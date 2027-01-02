@@ -33,6 +33,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- name: 🇱🇺 LU 04 - xiaobo
+  type: vless
+  server: 104.18.2.92
+  port: 443
+  uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: abibas.nl.eu.org
+  network: ws
+  ws-opts:
+    path: /l33tLhx0SFASG4l9FERJ1g
+    headers:
+      Host: abibas.nl.eu.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +55,7 @@ proxy-groups:
   - 🇱🇺 LU 01 - xiaobo
   - 🇱🇺 LU 02 - xiaobo
   - 🇱🇺 LU 03 - xiaobo
+  - 🇱🇺 LU 04 - xiaobo
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +64,6 @@ proxy-groups:
   - 🇱🇺 LU 01 - xiaobo
   - 🇱🇺 LU 02 - xiaobo
   - 🇱🇺 LU 03 - xiaobo
+  - 🇱🇺 LU 04 - xiaobo
 rules:
 - MATCH,PROXIES
